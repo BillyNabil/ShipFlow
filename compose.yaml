@@ -1,0 +1,62 @@
+name: shipflow
+services:
+  app:
+    build: .
+    restart: unless-stopped
+    ports: ["127.0.0.1:${SF_PORT:-8740}:8740"]
+    environment:
+      SF_LISTEN: 0.0.0.0:8740
+      SF_MYSQL_DSN: "shipflow:${DB_PASSWORD:?Set DB_PASSWORD in .env}@tcp(db:3306)/shipflow?charset=utf8mb4&timeout=5s&readTimeout=20s&writeTimeout=20s"
+      SF_REDIS_ADDR: cache:6379
+      SF_AMQP_URL: "amqp://shipflow:${MQ_PASSWORD:?Set MQ_PASSWORD in .env}@mq:5672/"
+      SF_PASSWORD_ADMIN: "${SF_PASSWORD_ADMIN:?Set SF_PASSWORD_ADMIN in .env}"
+      SF_PASSWORD_WAREHOUSE: "${SF_PASSWORD_WAREHOUSE:-}"
+      SF_PASSWORD_SELLER: "${SF_PASSWORD_SELLER:-}"
+      SF_PASSWORD_COURIER: "${SF_PASSWORD_COURIER:-}"
+      SF_SEED: "${SF_SEED:-1}"
+    depends_on:
+      db: {condition: service_healthy}
+      mq: {condition: service_healthy}
+      cache: {condition: service_healthy}
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://127.0.0.1:8740/health"]
+      interval: 12s
+      timeout: 5s
+      retries: 10
+  db:
+    image: mysql:8.4
+    environment:
+      MYSQL_DATABASE: shipflow
+      MYSQL_USER: shipflow
+      MYSQL_PASSWORD: "${DB_PASSWORD:?Set DB_PASSWORD in .env}"
+      MYSQL_RANDOM_ROOT_PASSWORD: "yes"
+    volumes: [orders:/var/lib/mysql]
+    healthcheck:
+      test: ["CMD-SHELL","mysqladmin ping -h 127.0.0.1 --silent"]
+      interval: 5s
+      timeout: 5s
+      retries: 35
+  cache:
+    image: redis:7.4-alpine
+    command: ["redis-server","--maxmemory","96mb","--maxmemory-policy","allkeys-lru"]
+    healthcheck:
+      test: ["CMD","redis-cli","ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+  mq:
+    image: rabbitmq:4.4-management
+    hostname: shipflow-mq
+    environment:
+      RABBITMQ_DEFAULT_USER: shipflow
+      RABBITMQ_DEFAULT_PASS: "${MQ_PASSWORD:?Set MQ_PASSWORD in .env}"
+    volumes: [queues:/var/lib/rabbitmq]
+    ports: ["127.0.0.1:${MQ_CONSOLE_PORT:-15672}:15672"]
+    healthcheck:
+      test: ["CMD","rabbitmq-diagnostics","-q","ping"]
+      interval: 6s
+      timeout: 6s
+      retries: 30
+volumes:
+  orders:
+  queues:

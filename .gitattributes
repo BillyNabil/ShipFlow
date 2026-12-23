@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.ps1 text eol=crlf
+*.png binary
+*.woff2 binary
+web/package-lock.json linguist-generated=true
+openapi.json linguist-documentation=true
+samples/*.csv linguist-documentation=true

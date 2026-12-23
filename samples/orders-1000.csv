@@ -1,0 +1,1001 @@
+merchant_id,external_order_id,destination_city,weight_grams,sku,quantity,recipient,address,service
+LOAD01,LOAD-0001,Bandung,250,BOX-01,1,Penerima Demo 1,Jl. Simulasi Blok 2 No. 1,Ekspres
+LOAD01,LOAD-0002,Bogor,300,BOX-01,1,Penerima Demo 2,Jl. Simulasi Blok 3 No. 2,Hemat
+LOAD01,LOAD-0003,Jakarta Selatan,350,BOX-01,1,Penerima Demo 3,Jl. Simulasi Blok 4 No. 3,Reguler
+LOAD01,LOAD-0004,Solo,400,BOX-01,1,Penerima Demo 4,Jl. Simulasi Blok 5 No. 4,Ekspres
+LOAD01,LOAD-0005,Medan,450,BOX-01,1,Penerima Demo 5,Jl. Simulasi Blok 6 No. 5,Hemat
+LOAD01,LOAD-0006,Semarang,500,BOX-01,1,Penerima Demo 6,Jl. Simulasi Blok 7 No. 6,Reguler
+LOAD01,LOAD-0007,Surabaya,550,BOX-01,1,Penerima Demo 7,Jl. Simulasi Blok 8 No. 7,Ekspres
+LOAD01,LOAD-0008,Bekasi,600,BOX-01,1,Penerima Demo 8,Jl. Simulasi Blok 9 No. 8,Hemat
+LOAD01,LOAD-0009,Bandung,650,BOX-01,1,Penerima Demo 9,Jl. Simulasi Blok 10 No. 9,Reguler
+LOAD01,LOAD-0010,Bogor,700,BOX-01,1,Penerima Demo 10,Jl. Simulasi Blok 11 No. 10,Ekspres
+LOAD01,LOAD-0011,Jakarta Selatan,750,BOX-01,1,Penerima Demo 11,Jl. Simulasi Blok 12 No. 11,Hemat
+LOAD01,LOAD-0012,Solo,800,BOX-01,1,Penerima Demo 12,Jl. Simulasi Blok 1 No. 12,Reguler
+LOAD01,LOAD-0013,Medan,850,BOX-01,1,Penerima Demo 13,Jl. Simulasi Blok 2 No. 13,Ekspres
+LOAD01,LOAD-0014,Semarang,900,BOX-01,1,Penerima Demo 14,Jl. Simulasi Blok 3 No. 14,Hemat
+LOAD01,LOAD-0015,Surabaya,950,BOX-01,1,Penerima Demo 15,Jl. Simulasi Blok 4 No. 15,Reguler
+LOAD01,LOAD-0016,Bekasi,1000,BOX-01,1,Penerima Demo 16,Jl. Simulasi Blok 5 No. 16,Ekspres
+LOAD01,LOAD-0017,Bandung,1050,BOX-01,1,Penerima Demo 17,Jl. Simulasi Blok 6 No. 17,Hemat
+LOAD01,LOAD-0018,Bogor,1100,BOX-01,1,Penerima Demo 18,Jl. Simulasi Blok 7 No. 18,Reguler
+LOAD01,LOAD-0019,Jakarta Selatan,1150,BOX-01,1,Penerima Demo 19,Jl. Simulasi Blok 8 No. 19,Ekspres
+LOAD01,LOAD-0020,Solo,1200,BOX-01,1,Penerima Demo 20,Jl. Simulasi Blok 9 No. 20,Hemat
+LOAD01,LOAD-0021,Medan,1250,BOX-01,1,Penerima Demo 21,Jl. Simulasi Blok 10 No. 21,Reguler
+LOAD01,LOAD-0022,Semarang,1300,BOX-01,1,Penerima Demo 22,Jl. Simulasi Blok 11 No. 22,Ekspres
+LOAD01,LOAD-0023,Surabaya,1350,BOX-01,1,Penerima Demo 23,Jl. Simulasi Blok 12 No. 23,Hemat
+LOAD01,LOAD-0024,Bekasi,200,BOX-01,1,Penerima Demo 24,Jl. Simulasi Blok 1 No. 24,Reguler
+LOAD01,LOAD-0025,Bandung,250,BOX-01,1,Penerima Demo 25,Jl. Simulasi Blok 2 No. 25,Ekspres
+LOAD01,LOAD-0026,Bogor,300,BOX-01,1,Penerima Demo 26,Jl. Simulasi Blok 3 No. 26,Hemat
+LOAD01,LOAD-0027,Jakarta Selatan,350,BOX-01,1,Penerima Demo 27,Jl. Simulasi Blok 4 No. 27,Reguler
+LOAD01,LOAD-0028,Solo,400,BOX-01,1,Penerima Demo 28,Jl. Simulasi Blok 5 No. 28,Ekspres
+LOAD01,LOAD-0029,Medan,450,BOX-01,1,Penerima Demo 29,Jl. Simulasi Blok 6 No. 29,Hemat
+LOAD01,LOAD-0030,Semarang,500,BOX-01,1,Penerima Demo 30,Jl. Simulasi Blok 7 No. 30,Reguler
+LOAD01,LOAD-0031,Surabaya,550,BOX-01,1,Penerima Demo 31,Jl. Simulasi Blok 8 No. 31,Ekspres
+LOAD01,LOAD-0032,Bekasi,600,BOX-01,1,Penerima Demo 32,Jl. Simulasi Blok 9 No. 32,Hemat
+LOAD01,LOAD-0033,Bandung,650,BOX-01,1,Penerima Demo 33,Jl. Simulasi Blok 10 No. 33,Reguler
+LOAD01,LOAD-0034,Bogor,700,BOX-01,1,Penerima Demo 34,Jl. Simulasi Blok 11 No. 34,Ekspres
+LOAD01,LOAD-0035,Jakarta Selatan,750,BOX-01,1,Penerima Demo 35,Jl. Simulasi Blok 12 No. 35,Hemat
+LOAD01,LOAD-0036,Solo,800,BOX-01,1,Penerima Demo 36,Jl. Simulasi Blok 1 No. 36,Reguler
+LOAD01,LOAD-0037,Medan,850,BOX-01,1,Penerima Demo 37,Jl. Simulasi Blok 2 No. 37,Ekspres
+LOAD01,LOAD-0038,Semarang,900,BOX-01,1,Penerima Demo 38,Jl. Simulasi Blok 3 No. 38,Hemat
+LOAD01,LOAD-0039,Surabaya,950,BOX-01,1,Penerima Demo 39,Jl. Simulasi Blok 4 No. 39,Reguler
+LOAD01,LOAD-0040,Bekasi,1000,BOX-01,1,Penerima Demo 40,Jl. Simulasi Blok 5 No. 40,Ekspres
+LOAD01,LOAD-0041,Bandung,1050,BOX-01,1,Penerima Demo 41,Jl. Simulasi Blok 6 No. 41,Hemat
+LOAD01,LOAD-0042,Bogor,1100,BOX-01,1,Penerima Demo 42,Jl. Simulasi Blok 7 No. 42,Reguler
+LOAD01,LOAD-0043,Jakarta Selatan,1150,BOX-01,1,Penerima Demo 43,Jl. Simulasi Blok 8 No. 43,Ekspres
+LOAD01,LOAD-0044,Solo,1200,BOX-01,1,Penerima Demo 44,Jl. Simulasi Blok 9 No. 44,Hemat
+LOAD01,LOAD-0045,Medan,1250,BOX-01,1,Penerima Demo 45,Jl. Simulasi Blok 10 No. 45,Reguler
+LOAD01,LOAD-0046,Semarang,1300,BOX-01,1,Penerima Demo 46,Jl. Simulasi Blok 11 No. 46,Ekspres
+LOAD01,LOAD-0047,Surabaya,1350,BOX-01,1,Penerima Demo 47,Jl. Simulasi Blok 12 No. 47,Hemat
+LOAD01,LOAD-0048,Bekasi,200,BOX-01,1,Penerima Demo 48,Jl. Simulasi Blok 1 No. 48,Reguler
+LOAD01,LOAD-0049,Bandung,250,BOX-01,1,Penerima Demo 49,Jl. Simulasi Blok 2 No. 49,Ekspres
+LOAD01,LOAD-0050,Bogor,300,BOX-01,1,Penerima Demo 50,Jl. Simulasi Blok 3 No. 50,Hemat
+LOAD01,LOAD-0051,Jakarta Selatan,350,BOX-01,1,Penerima Demo 51,Jl. Simulasi Blok 4 No. 51,Reguler
+LOAD01,LOAD-0052,Solo,400,BOX-01,1,Penerima Demo 52,Jl. Simulasi Blok 5 No. 52,Ekspres
+LOAD01,LOAD-0053,Medan,450,BOX-01,1,Penerima Demo 53,Jl. Simulasi Blok 6 No. 53,Hemat
+LOAD01,LOAD-0054,Semarang,500,BOX-01,1,Penerima Demo 54,Jl. Simulasi Blok 7 No. 54,Reguler
+LOAD01,LOAD-0055,Surabaya,550,BOX-01,1,Penerima Demo 55,Jl. Simulasi Blok 8 No. 55,Ekspres
+LOAD01,LOAD-0056,Bekasi,600,BOX-01,1,Penerima Demo 56,Jl. Simulasi Blok 9 No. 56,Hemat
+LOAD01,LOAD-0057,Bandung,650,BOX-01,1,Penerima Demo 57,Jl. Simulasi Blok 10 No. 57,Reguler
+LOAD01,LOAD-0058,Bogor,700,BOX-01,1,Penerima Demo 58,Jl. Simulasi Blok 11 No. 58,Ekspres
+LOAD01,LOAD-0059,Jakarta Selatan,750,BOX-01,1,Penerima Demo 59,Jl. Simulasi Blok 12 No. 59,Hemat
+LOAD01,LOAD-0060,Solo,800,BOX-01,1,Penerima Demo 60,Jl. Simulasi Blok 1 No. 60,Reguler
+LOAD01,LOAD-0061,Medan,850,BOX-01,1,Penerima Demo 61,Jl. Simulasi Blok 2 No. 61,Ekspres
+LOAD01,LOAD-0062,Semarang,900,BOX-01,1,Penerima Demo 62,Jl. Simulasi Blok 3 No. 62,Hemat
+LOAD01,LOAD-0063,Surabaya,950,BOX-01,1,Penerima Demo 63,Jl. Simulasi Blok 4 No. 63,Reguler
+LOAD01,LOAD-0064,Bekasi,1000,BOX-01,1,Penerima Demo 64,Jl. Simulasi Blok 5 No. 64,Ekspres
+LOAD01,LOAD-0065,Bandung,1050,BOX-01,1,Penerima Demo 65,Jl. Simulasi Blok 6 No. 65,Hemat
+LOAD01,LOAD-0066,Bogor,1100,BOX-01,1,Penerima Demo 66,Jl. Simulasi Blok 7 No. 66,Reguler
+LOAD01,LOAD-0067,Jakarta Selatan,1150,BOX-01,1,Penerima Demo 67,Jl. Simulasi Blok 8 No. 67,Ekspres
+LOAD01,LOAD-0068,Solo,1200,BOX-01,1,Penerima Demo 68,Jl. Simulasi Blok 9 No. 68,Hemat
+LOAD01,LOAD-0069,Medan,1250,BOX-01,1,Penerima Demo 69,Jl. Simulasi Blok 10 No. 69,Reguler
+LOAD01,LOAD-0070,Semarang,1300,BOX-01,1,Penerima Demo 70,Jl. Simulasi Blok 11 No. 70,Ekspres
+LOAD01,LOAD-0071,Surabaya,1350,BOX-01,1,Penerima Demo 71,Jl. Simulasi Blok 12 No. 71,Hemat
+LOAD01,LOAD-0072,Bekasi,200,BOX-01,1,Penerima Demo 72,Jl. Simulasi Blok 1 No. 72,Reguler
+LOAD01,LOAD-0073,Bandung,250,BOX-01,1,Penerima Demo 73,Jl. Simulasi Blok 2 No. 73,Ekspres
+LOAD01,LOAD-0074,Bogor,300,BOX-01,1,Penerima Demo 74,Jl. Simulasi Blok 3 No. 74,Hemat
+LOAD01,LOAD-0075,Jakarta Selatan,350,BOX-01,1,Penerima Demo 75,Jl. Simulasi Blok 4 No. 75,Reguler
+LOAD01,LOAD-0076,Solo,400,BOX-01,1,Penerima Demo 76,Jl. Simulasi Blok 5 No. 76,Ekspres
+LOAD01,LOAD-0077,Medan,450,BOX-01,1,Penerima Demo 77,Jl. Simulasi Blok 6 No. 77,Hemat
+LOAD01,LOAD-0078,Semarang,500,BOX-01,1,Penerima Demo 78,Jl. Simulasi Blok 7 No. 78,Reguler
+LOAD01,LOAD-0079,Surabaya,550,BOX-01,1,Penerima Demo 79,Jl. Simulasi Blok 8 No. 79,Ekspres
+LOAD01,LOAD-0080,Bekasi,600,BOX-01,1,Penerima Demo 80,Jl. Simulasi Blok 9 No. 80,Hemat
+LOAD01,LOAD-0081,Bandung,650,BOX-01,1,Penerima Demo 81,Jl. Simulasi Blok 10 No. 81,Reguler
+LOAD01,LOAD-0082,Bogor,700,BOX-01,1,Penerima Demo 82,Jl. Simulasi Blok 11 No. 82,Ekspres
+LOAD01,LOAD-0083,Jakarta Selatan,750,BOX-01,1,Penerima Demo 83,Jl. Simulasi Blok 12 No. 83,Hemat
+LOAD01,LOAD-0084,Solo,800,BOX-01,1,Penerima Demo 84,Jl. Simulasi Blok 1 No. 84,Reguler
+LOAD01,LOAD-0085,Medan,850,BOX-01,1,Penerima Demo 85,Jl. Simulasi Blok 2 No. 85,Ekspres
+LOAD01,LOAD-0086,Semarang,900,BOX-01,1,Penerima Demo 86,Jl. Simulasi Blok 3 No. 86,Hemat
+LOAD01,LOAD-0087,Surabaya,950,BOX-01,1,Penerima Demo 87,Jl. Simulasi Blok 4 No. 87,Reguler
+LOAD01,LOAD-0088,Bekasi,1000,BOX-01,1,Penerima Demo 88,Jl. Simulasi Blok 5 No. 88,Ekspres
+LOAD01,LOAD-0089,Bandung,1050,BOX-01,1,Penerima Demo 89,Jl. Simulasi Blok 6 No. 89,Hemat
+LOAD01,LOAD-0090,Bogor,1100,BOX-01,1,Penerima Demo 90,Jl. Simulasi Blok 7 No. 90,Reguler
+LOAD01,LOAD-0091,Jakarta Selatan,1150,BOX-01,1,Penerima Demo 91,Jl. Simulasi Blok 8 No. 91,Ekspres
+LOAD01,LOAD-0092,Solo,1200,BOX-01,1,Penerima Demo 92,Jl. Simulasi Blok 9 No. 92,Hemat
+LOAD01,LOAD-0093,Medan,1250,BOX-01,1,Penerima Demo 93,Jl. Simulasi Blok 10 No. 93,Reguler
+LOAD01,LOAD-0094,Semarang,1300,BOX-01,1,Penerima Demo 94,Jl. Simulasi Blok 11 No. 94,Ekspres
+LOAD01,LOAD-0095,Surabaya,1350,BOX-01,1,Penerima Demo 95,Jl. Simulasi Blok 12 No. 95,Hemat
+LOAD01,LOAD-0096,Bekasi,200,BOX-01,1,Penerima Demo 96,Jl. Simulasi Blok 1 No. 96,Reguler
+LOAD01,LOAD-0097,Bandung,250,BOX-01,1,Penerima Demo 97,Jl. Simulasi Blok 2 No. 97,Ekspres
+LOAD01,LOAD-0098,Bogor,300,BOX-01,1,Penerima Demo 98,Jl. Simulasi Blok 3 No. 98,Hemat
+LOAD01,LOAD-0099,Jakarta Selatan,350,BOX-01,1,Penerima Demo 99,Jl. Simulasi Blok 4 No. 99,Reguler
+LOAD01,LOAD-0100,Solo,400,BOX-01,1,Penerima Demo 100,Jl. Simulasi Blok 5 No. 100,Ekspres
+LOAD01,LOAD-0101,Medan,450,BOX-01,1,Penerima Demo 101,Jl. Simulasi Blok 6 No. 101,Hemat
+LOAD01,LOAD-0102,Semarang,500,BOX-01,1,Penerima Demo 102,Jl. Simulasi Blok 7 No. 102,Reguler
+LOAD01,LOAD-0103,Surabaya,550,BOX-01,1,Penerima Demo 103,Jl. Simulasi Blok 8 No. 103,Ekspres
+LOAD01,LOAD-0104,Bekasi,600,BOX-01,1,Penerima Demo 104,Jl. Simulasi Blok 9 No. 104,Hemat
+LOAD01,LOAD-0105,Bandung,650,BOX-01,1,Penerima Demo 105,Jl. Simulasi Blok 10 No. 105,Reguler
+LOAD01,LOAD-0106,Bogor,700,BOX-01,1,Penerima Demo 106,Jl. Simulasi Blok 11 No. 106,Ekspres
+LOAD01,LOAD-0107,Jakarta Selatan,750,BOX-01,1,Penerima Demo 107,Jl. Simulasi Blok 12 No. 107,Hemat
+LOAD01,LOAD-0108,Solo,800,BOX-01,1,Penerima Demo 108,Jl. Simulasi Blok 1 No. 108,Reguler
+LOAD01,LOAD-0109,Medan,850,BOX-01,1,Penerima Demo 109,Jl. Simulasi Blok 2 No. 109,Ekspres
+LOAD01,LOAD-0110,Semarang,900,BOX-01,1,Penerima Demo 110,Jl. Simulasi Blok 3 No. 110,Hemat
+LOAD01,LOAD-0111,Surabaya,950,BOX-01,1,Penerima Demo 111,Jl. Simulasi Blok 4 No. 111,Reguler
+LOAD01,LOAD-0112,Bekasi,1000,BOX-01,1,Penerima Demo 112,Jl. Simulasi Blok 5 No. 112,Ekspres
+LOAD01,LOAD-0113,Bandung,1050,BOX-01,1,Penerima Demo 113,Jl. Simulasi Blok 6 No. 113,Hemat
+LOAD01,LOAD-0114,Bogor,1100,BOX-01,1,Penerima Demo 114,Jl. Simulasi Blok 7 No. 114,Reguler
+LOAD01,LOAD-0115,Jakarta Selatan,1150,BOX-01,1,Penerima Demo 115,Jl. Simulasi Blok 8 No. 115,Ekspres
+LOAD01,LOAD-0116,Solo,1200,BOX-01,1,Penerima Demo 116,Jl. Simulasi Blok 9 No. 116,Hemat
+LOAD01,LOAD-0117,Medan,1250,BOX-01,1,Penerima Demo 117,Jl. Simulasi Blok 10 No. 117,Reguler
+LOAD01,LOAD-0118,Semarang,1300,BOX-01,1,Penerima Demo 118,Jl. Simulasi Blok 11 No. 118,Ekspres
+LOAD01,LOAD-0119,Surabaya,1350,BOX-01,1,Penerima Demo 119,Jl. Simulasi Blok 12 No. 119,Hemat
+LOAD01,LOAD-0120,Bekasi,200,BOX-01,1,Penerima Demo 120,Jl. Simulasi Blok 1 No. 120,Reguler
+LOAD01,LOAD-0121,Bandung,250,BOX-01,1,Penerima Demo 121,Jl. Simulasi Blok 2 No. 121,Ekspres
+LOAD01,LOAD-0122,Bogor,300,BOX-01,1,Penerima Demo 122,Jl. Simulasi Blok 3 No. 122,Hemat
+LOAD01,LOAD-0123,Jakarta Selatan,350,BOX-01,1,Penerima Demo 123,Jl. Simulasi Blok 4 No. 123,Reguler
+LOAD01,LOAD-0124,Solo,400,BOX-01,1,Penerima Demo 124,Jl. Simulasi Blok 5 No. 124,Ekspres
+LOAD01,LOAD-0125,Medan,450,BOX-01,1,Penerima Demo 125,Jl. Simulasi Blok 6 No. 125,Hemat
+LOAD01,LOAD-0126,Semarang,500,BOX-01,1,Penerima Demo 126,Jl. Simulasi Blok 7 No. 126,Reguler
+LOAD01,LOAD-0127,Surabaya,550,BOX-01,1,Penerima Demo 127,Jl. Simulasi Blok 8 No. 127,Ekspres
+LOAD01,LOAD-0128,Bekasi,600,BOX-01,1,Penerima Demo 128,Jl. Simulasi Blok 9 No. 128,Hemat
+LOAD01,LOAD-0129,Bandung,650,BOX-01,1,Penerima Demo 129,Jl. Simulasi Blok 10 No. 129,Reguler
+LOAD01,LOAD-0130,Bogor,700,BOX-01,1,Penerima Demo 130,Jl. Simulasi Blok 11 No. 130,Ekspres
+LOAD01,LOAD-0131,Jakarta Selatan,750,BOX-01,1,Penerima Demo 131,Jl. Simulasi Blok 12 No. 131,Hemat
+LOAD01,LOAD-0132,Solo,800,BOX-01,1,Penerima Demo 132,Jl. Simulasi Blok 1 No. 132,Reguler
+LOAD01,LOAD-0133,Medan,850,BOX-01,1,Penerima Demo 133,Jl. Simulasi Blok 2 No. 133,Ekspres
+LOAD01,LOAD-0134,Semarang,900,BOX-01,1,Penerima Demo 134,Jl. Simulasi Blok 3 No. 134,Hemat
+LOAD01,LOAD-0135,Surabaya,950,BOX-01,1,Penerima Demo 135,Jl. Simulasi Blok 4 No. 135,Reguler
+LOAD01,LOAD-0136,Bekasi,1000,BOX-01,1,Penerima Demo 136,Jl. Simulasi Blok 5 No. 136,Ekspres
+LOAD01,LOAD-0137,Bandung,1050,BOX-01,1,Penerima Demo 137,Jl. Simulasi Blok 6 No. 137,Hemat
+LOAD01,LOAD-0138,Bogor,1100,BOX-01,1,Penerima Demo 138,Jl. Simulasi Blok 7 No. 138,Reguler
+LOAD01,LOAD-0139,Jakarta Selatan,1150,BOX-01,1,Penerima Demo 139,Jl. Simulasi Blok 8 No. 139,Ekspres
+LOAD01,LOAD-0140,Solo,1200,BOX-01,1,Penerima Demo 140,Jl. Simulasi Blok 9 No. 140,Hemat
+LOAD01,LOAD-0141,Medan,1250,BOX-01,1,Penerima Demo 141,Jl. Simulasi Blok 10 No. 141,Reguler
+LOAD01,LOAD-0142,Semarang,1300,BOX-01,1,Penerima Demo 142,Jl. Simulasi Blok 11 No. 142,Ekspres
+LOAD01,LOAD-0143,Surabaya,1350,BOX-01,1,Penerima Demo 143,Jl. Simulasi Blok 12 No. 143,Hemat
+LOAD01,LOAD-0144,Bekasi,200,BOX-01,1,Penerima Demo 144,Jl. Simulasi Blok 1 No. 144,Reguler
+LOAD01,LOAD-0145,Bandung,250,BOX-01,1,Penerima Demo 145,Jl. Simulasi Blok 2 No. 145,Ekspres
+LOAD01,LOAD-0146,Bogor,300,BOX-01,1,Penerima Demo 146,Jl. Simulasi Blok 3 No. 146,Hemat
+LOAD01,LOAD-0147,Jakarta Selatan,350,BOX-01,1,Penerima Demo 147,Jl. Simulasi Blok 4 No. 147,Reguler
+LOAD01,LOAD-0148,Solo,400,BOX-01,1,Penerima Demo 148,Jl. Simulasi Blok 5 No. 148,Ekspres
+LOAD01,LOAD-0149,Medan,450,BOX-01,1,Penerima Demo 149,Jl. Simulasi Blok 6 No. 149,Hemat
+LOAD01,LOAD-0150,Semarang,500,BOX-01,1,Penerima Demo 150,Jl. Simulasi Blok 7 No. 150,Reguler
+LOAD01,LOAD-0151,Surabaya,550,BOX-01,1,Penerima Demo 151,Jl. Simulasi Blok 8 No. 151,Ekspres
+LOAD01,LOAD-0152,Bekasi,600,BOX-01,1,Penerima Demo 152,Jl. Simulasi Blok 9 No. 152,Hemat
+LOAD01,LOAD-0153,Bandung,650,BOX-01,1,Penerima Demo 153,Jl. Simulasi Blok 10 No. 153,Reguler
+LOAD01,LOAD-0154,Bogor,700,BOX-01,1,Penerima Demo 154,Jl. Simulasi Blok 11 No. 154,Ekspres
+LOAD01,LOAD-0155,Jakarta Selatan,750,BOX-01,1,Penerima Demo 155,Jl. Simulasi Blok 12 No. 155,Hemat
+LOAD01,LOAD-0156,Solo,800,BOX-01,1,Penerima Demo 156,Jl. Simulasi Blok 1 No. 156,Reguler
+LOAD01,LOAD-0157,Medan,850,BOX-01,1,Penerima Demo 157,Jl. Simulasi Blok 2 No. 157,Ekspres
+LOAD01,LOAD-0158,Semarang,900,BOX-01,1,Penerima Demo 158,Jl. Simulasi Blok 3 No. 158,Hemat
+LOAD01,LOAD-0159,Surabaya,950,BOX-01,1,Penerima Demo 159,Jl. Simulasi Blok 4 No. 159,Reguler
+LOAD01,LOAD-0160,Bekasi,1000,BOX-01,1,Penerima Demo 160,Jl. Simulasi Blok 5 No. 160,Ekspres
+LOAD01,LOAD-0161,Bandung,1050,BOX-01,1,Penerima Demo 161,Jl. Simulasi Blok 6 No. 161,Hemat
+LOAD01,LOAD-0162,Bogor,1100,BOX-01,1,Penerima Demo 162,Jl. Simulasi Blok 7 No. 162,Reguler
+LOAD01,LOAD-0163,Jakarta Selatan,1150,BOX-01,1,Penerima Demo 163,Jl. Simulasi Blok 8 No. 163,Ekspres
+LOAD01,LOAD-0164,Solo,1200,BOX-01,1,Penerima Demo 164,Jl. Simulasi Blok 9 No. 164,Hemat
+LOAD01,LOAD-0165,Medan,1250,BOX-01,1,Penerima Demo 165,Jl. Simulasi Blok 10 No. 165,Reguler
+LOAD01,LOAD-0166,Semarang,1300,BOX-01,1,Penerima Demo 166,Jl. Simulasi Blok 11 No. 166,Ekspres
+LOAD01,LOAD-0167,Surabaya,1350,BOX-01,1,Penerima Demo 167,Jl. Simulasi Blok 12 No. 167,Hemat
+LOAD01,LOAD-0168,Bekasi,200,BOX-01,1,Penerima Demo 168,Jl. Simulasi Blok 1 No. 168,Reguler
+LOAD01,LOAD-0169,Bandung,250,BOX-01,1,Penerima Demo 169,Jl. Simulasi Blok 2 No. 169,Ekspres
+LOAD01,LOAD-0170,Bogor,300,BOX-01,1,Penerima Demo 170,Jl. Simulasi Blok 3 No. 170,Hemat
+LOAD01,LOAD-0171,Jakarta Selatan,350,BOX-01,1,Penerima Demo 171,Jl. Simulasi Blok 4 No. 171,Reguler
+LOAD01,LOAD-0172,Solo,400,BOX-01,1,Penerima Demo 172,Jl. Simulasi Blok 5 No. 172,Ekspres
+LOAD01,LOAD-0173,Medan,450,BOX-01,1,Penerima Demo 173,Jl. Simulasi Blok 6 No. 173,Hemat
+LOAD01,LOAD-0174,Semarang,500,BOX-01,1,Penerima Demo 174,Jl. Simulasi Blok 7 No. 174,Reguler
+LOAD01,LOAD-0175,Surabaya,550,BOX-01,1,Penerima Demo 175,Jl. Simulasi Blok 8 No. 175,Ekspres
+LOAD01,LOAD-0176,Bekasi,600,BOX-01,1,Penerima Demo 176,Jl. Simulasi Blok 9 No. 176,Hemat
+LOAD01,LOAD-0177,Bandung,650,BOX-01,1,Penerima Demo 177,Jl. Simulasi Blok 10 No. 177,Reguler
+LOAD01,LOAD-0178,Bogor,700,BOX-01,1,Penerima Demo 178,Jl. Simulasi Blok 11 No. 178,Ekspres
+LOAD01,LOAD-0179,Jakarta Selatan,750,BOX-01,1,Penerima Demo 179,Jl. Simulasi Blok 12 No. 179,Hemat
+LOAD01,LOAD-0180,Solo,800,BOX-01,1,Penerima Demo 180,Jl. Simulasi Blok 1 No. 180,Reguler
+LOAD01,LOAD-0181,Medan,850,BOX-01,1,Penerima Demo 181,Jl. Simulasi Blok 2 No. 181,Ekspres
+LOAD01,LOAD-0182,Semarang,900,BOX-01,1,Penerima Demo 182,Jl. Simulasi Blok 3 No. 182,Hemat
+LOAD01,LOAD-0183,Surabaya,950,BOX-01,1,Penerima Demo 183,Jl. Simulasi Blok 4 No. 183,Reguler
+LOAD01,LOAD-0184,Bekasi,1000,BOX-01,1,Penerima Demo 184,Jl. Simulasi Blok 5 No. 184,Ekspres
+LOAD01,LOAD-0185,Bandung,1050,BOX-01,1,Penerima Demo 185,Jl. Simulasi Blok 6 No. 185,Hemat
+LOAD01,LOAD-0186,Bogor,1100,BOX-01,1,Penerima Demo 186,Jl. Simulasi Blok 7 No. 186,Reguler
+LOAD01,LOAD-0187,Jakarta Selatan,1150,BOX-01,1,Penerima Demo 187,Jl. Simulasi Blok 8 No. 187,Ekspres
+LOAD01,LOAD-0188,Solo,1200,BOX-01,1,Penerima Demo 188,Jl. Simulasi Blok 9 No. 188,Hemat
+LOAD01,LOAD-0189,Medan,1250,BOX-01,1,Penerima Demo 189,Jl. Simulasi Blok 10 No. 189,Reguler
+LOAD01,LOAD-0190,Semarang,1300,BOX-01,1,Penerima Demo 190,Jl. Simulasi Blok 11 No. 190,Ekspres
+LOAD01,LOAD-0191,Surabaya,1350,BOX-01,1,Penerima Demo 191,Jl. Simulasi Blok 12 No. 191,Hemat
+LOAD01,LOAD-0192,Bekasi,200,BOX-01,1,Penerima Demo 192,Jl. Simulasi Blok 1 No. 192,Reguler
+LOAD01,LOAD-0193,Bandung,250,BOX-01,1,Penerima Demo 193,Jl. Simulasi Blok 2 No. 193,Ekspres
+LOAD01,LOAD-0194,Bogor,300,BOX-01,1,Penerima Demo 194,Jl. Simulasi Blok 3 No. 194,Hemat
+LOAD01,LOAD-0195,Jakarta Selatan,350,BOX-01,1,Penerima Demo 195,Jl. Simulasi Blok 4 No. 195,Reguler
+LOAD01,LOAD-0196,Solo,400,BOX-01,1,Penerima Demo 196,Jl. Simulasi Blok 5 No. 196,Ekspres
+LOAD01,LOAD-0197,Medan,450,BOX-01,1,Penerima Demo 197,Jl. Simulasi Blok 6 No. 197,Hemat
+LOAD01,LOAD-0198,Semarang,500,BOX-01,1,Penerima Demo 198,Jl. Simulasi Blok 7 No. 198,Reguler
+LOAD01,LOAD-0199,Surabaya,550,BOX-01,1,Penerima Demo 199,Jl. Simulasi Blok 8 No. 199,Ekspres
+LOAD01,LOAD-0200,Bekasi,600,BOX-01,1,Penerima Demo 200,Jl. Simulasi Blok 9 No. 200,Hemat
+LOAD01,LOAD-0201,Bandung,650,BOX-01,1,Penerima Demo 201,Jl. Simulasi Blok 10 No. 201,Reguler
+LOAD01,LOAD-0202,Bogor,700,BOX-01,1,Penerima Demo 202,Jl. Simulasi Blok 11 No. 202,Ekspres
+LOAD01,LOAD-0203,Jakarta Selatan,750,BOX-01,1,Penerima Demo 203,Jl. Simulasi Blok 12 No. 203,Hemat
+LOAD01,LOAD-0204,Solo,800,BOX-01,1,Penerima Demo 204,Jl. Simulasi Blok 1 No. 204,Reguler
+LOAD01,LOAD-0205,Medan,850,BOX-01,1,Penerima Demo 205,Jl. Simulasi Blok 2 No. 205,Ekspres
+LOAD01,LOAD-0206,Semarang,900,BOX-01,1,Penerima Demo 206,Jl. Simulasi Blok 3 No. 206,Hemat
+LOAD01,LOAD-0207,Surabaya,950,BOX-01,1,Penerima Demo 207,Jl. Simulasi Blok 4 No. 207,Reguler
+LOAD01,LOAD-0208,Bekasi,1000,BOX-01,1,Penerima Demo 208,Jl. Simulasi Blok 5 No. 208,Ekspres
+LOAD01,LOAD-0209,Bandung,1050,BOX-01,1,Penerima Demo 209,Jl. Simulasi Blok 6 No. 209,Hemat
+LOAD01,LOAD-0210,Bogor,1100,BOX-01,1,Penerima Demo 210,Jl. Simulasi Blok 7 No. 210,Reguler
+LOAD01,LOAD-0211,Jakarta Selatan,1150,BOX-01,1,Penerima Demo 211,Jl. Simulasi Blok 8 No. 211,Ekspres
+LOAD01,LOAD-0212,Solo,1200,BOX-01,1,Penerima Demo 212,Jl. Simulasi Blok 9 No. 212,Hemat
+LOAD01,LOAD-0213,Medan,1250,BOX-01,1,Penerima Demo 213,Jl. Simulasi Blok 10 No. 213,Reguler
+LOAD01,LOAD-0214,Semarang,1300,BOX-01,1,Penerima Demo 214,Jl. Simulasi Blok 11 No. 214,Ekspres
+LOAD01,LOAD-0215,Surabaya,1350,BOX-01,1,Penerima Demo 215,Jl. Simulasi Blok 12 No. 215,Hemat
+LOAD01,LOAD-0216,Bekasi,200,BOX-01,1,Penerima Demo 216,Jl. Simulasi Blok 1 No. 216,Reguler
+LOAD01,LOAD-0217,Bandung,250,BOX-01,1,Penerima Demo 217,Jl. Simulasi Blok 2 No. 217,Ekspres
+LOAD01,LOAD-0218,Bogor,300,BOX-01,1,Penerima Demo 218,Jl. Simulasi Blok 3 No. 218,Hemat
+LOAD01,LOAD-0219,Jakarta Selatan,350,BOX-01,1,Penerima Demo 219,Jl. Simulasi Blok 4 No. 219,Reguler
+LOAD01,LOAD-0220,Solo,400,BOX-01,1,Penerima Demo 220,Jl. Simulasi Blok 5 No. 220,Ekspres
+LOAD01,LOAD-0221,Medan,450,BOX-01,1,Penerima Demo 221,Jl. Simulasi Blok 6 No. 221,Hemat
+LOAD01,LOAD-0222,Semarang,500,BOX-01,1,Penerima Demo 222,Jl. Simulasi Blok 7 No. 222,Reguler
+LOAD01,LOAD-0223,Surabaya,550,BOX-01,1,Penerima Demo 223,Jl. Simulasi Blok 8 No. 223,Ekspres
+LOAD01,LOAD-0224,Bekasi,600,BOX-01,1,Penerima Demo 224,Jl. Simulasi Blok 9 No. 224,Hemat
+LOAD01,LOAD-0225,Bandung,650,BOX-01,1,Penerima Demo 225,Jl. Simulasi Blok 10 No. 225,Reguler
+LOAD01,LOAD-0226,Bogor,700,BOX-01,1,Penerima Demo 226,Jl. Simulasi Blok 11 No. 226,Ekspres
+LOAD01,LOAD-0227,Jakarta Selatan,750,BOX-01,1,Penerima Demo 227,Jl. Simulasi Blok 12 No. 227,Hemat
+LOAD01,LOAD-0228,Solo,800,BOX-01,1,Penerima Demo 228,Jl. Simulasi Blok 1 No. 228,Reguler
+LOAD01,LOAD-0229,Medan,850,BOX-01,1,Penerima Demo 229,Jl. Simulasi Blok 2 No. 229,Ekspres
+LOAD01,LOAD-0230,Semarang,900,BOX-01,1,Penerima Demo 230,Jl. Simulasi Blok 3 No. 230,Hemat
+LOAD01,LOAD-0231,Surabaya,950,BOX-01,1,Penerima Demo 231,Jl. Simulasi Blok 4 No. 231,Reguler
+LOAD01,LOAD-0232,Bekasi,1000,BOX-01,1,Penerima Demo 232,Jl. Simulasi Blok 5 No. 232,Ekspres
+LOAD01,LOAD-0233,Bandung,1050,BOX-01,1,Penerima Demo 233,Jl. Simulasi Blok 6 No. 233,Hemat
+LOAD01,LOAD-0234,Bogor,1100,BOX-01,1,Penerima Demo 234,Jl. Simulasi Blok 7 No. 234,Reguler
+LOAD01,LOAD-0235,Jakarta Selatan,1150,BOX-01,1,Penerima Demo 235,Jl. Simulasi Blok 8 No. 235,Ekspres
+LOAD01,LOAD-0236,Solo,1200,BOX-01,1,Penerima Demo 236,Jl. Simulasi Blok 9 No. 236,Hemat
+LOAD01,LOAD-0237,Medan,1250,BOX-01,1,Penerima Demo 237,Jl. Simulasi Blok 10 No. 237,Reguler
+LOAD01,LOAD-0238,Semarang,1300,BOX-01,1,Penerima Demo 238,Jl. Simulasi Blok 11 No. 238,Ekspres
+LOAD01,LOAD-0239,Surabaya,1350,BOX-01,1,Penerima Demo 239,Jl. Simulasi Blok 12 No. 239,Hemat
+LOAD01,LOAD-0240,Bekasi,200,BOX-01,1,Penerima Demo 240,Jl. Simulasi Blok 1 No. 240,Reguler
+LOAD01,LOAD-0241,Bandung,250,BOX-01,1,Penerima Demo 241,Jl. Simulasi Blok 2 No. 241,Ekspres
+LOAD01,LOAD-0242,Bogor,300,BOX-01,1,Penerima Demo 242,Jl. Simulasi Blok 3 No. 242,Hemat
+LOAD01,LOAD-0243,Jakarta Selatan,350,BOX-01,1,Penerima Demo 243,Jl. Simulasi Blok 4 No. 243,Reguler
+LOAD01,LOAD-0244,Solo,400,BOX-01,1,Penerima Demo 244,Jl. Simulasi Blok 5 No. 244,Ekspres
+LOAD01,LOAD-0245,Medan,450,BOX-01,1,Penerima Demo 245,Jl. Simulasi Blok 6 No. 245,Hemat
+LOAD01,LOAD-0246,Semarang,500,BOX-01,1,Penerima Demo 246,Jl. Simulasi Blok 7 No. 246,Reguler
+LOAD01,LOAD-0247,Surabaya,550,BOX-01,1,Penerima Demo 247,Jl. Simulasi Blok 8 No. 247,Ekspres
+LOAD01,LOAD-0248,Bekasi,600,BOX-01,1,Penerima Demo 248,Jl. Simulasi Blok 9 No. 248,Hemat
+LOAD01,LOAD-0249,Bandung,650,BOX-01,1,Penerima Demo 249,Jl. Simulasi Blok 10 No. 249,Reguler
+LOAD01,LOAD-0250,Bogor,700,BOX-01,1,Penerima Demo 250,Jl. Simulasi Blok 11 No. 250,Ekspres
+LOAD01,LOAD-0251,Jakarta Selatan,750,BOX-01,1,Penerima Demo 251,Jl. Simulasi Blok 12 No. 251,Hemat
+LOAD01,LOAD-0252,Solo,800,BOX-01,1,Penerima Demo 252,Jl. Simulasi Blok 1 No. 252,Reguler
+LOAD01,LOAD-0253,Medan,850,BOX-01,1,Penerima Demo 253,Jl. Simulasi Blok 2 No. 253,Ekspres
+LOAD01,LOAD-0254,Semarang,900,BOX-01,1,Penerima Demo 254,Jl. Simulasi Blok 3 No. 254,Hemat
+LOAD01,LOAD-0255,Surabaya,950,BOX-01,1,Penerima Demo 255,Jl. Simulasi Blok 4 No. 255,Reguler
+LOAD01,LOAD-0256,Bekasi,1000,BOX-01,1,Penerima Demo 256,Jl. Simulasi Blok 5 No. 256,Ekspres
+LOAD01,LOAD-0257,Bandung,1050,BOX-01,1,Penerima Demo 257,Jl. Simulasi Blok 6 No. 257,Hemat
+LOAD01,LOAD-0258,Bogor,1100,BOX-01,1,Penerima Demo 258,Jl. Simulasi Blok 7 No. 258,Reguler
+LOAD01,LOAD-0259,Jakarta Selatan,1150,BOX-01,1,Penerima Demo 259,Jl. Simulasi Blok 8 No. 259,Ekspres
+LOAD01,LOAD-0260,Solo,1200,BOX-01,1,Penerima Demo 260,Jl. Simulasi Blok 9 No. 260,Hemat
+LOAD01,LOAD-0261,Medan,1250,BOX-01,1,Penerima Demo 261,Jl. Simulasi Blok 10 No. 261,Reguler
+LOAD01,LOAD-0262,Semarang,1300,BOX-01,1,Penerima Demo 262,Jl. Simulasi Blok 11 No. 262,Ekspres
+LOAD01,LOAD-0263,Surabaya,1350,BOX-01,1,Penerima Demo 263,Jl. Simulasi Blok 12 No. 263,Hemat
+LOAD01,LOAD-0264,Bekasi,200,BOX-01,1,Penerima Demo 264,Jl. Simulasi Blok 1 No. 264,Reguler
+LOAD01,LOAD-0265,Bandung,250,BOX-01,1,Penerima Demo 265,Jl. Simulasi Blok 2 No. 265,Ekspres
+LOAD01,LOAD-0266,Bogor,300,BOX-01,1,Penerima Demo 266,Jl. Simulasi Blok 3 No. 266,Hemat
+LOAD01,LOAD-0267,Jakarta Selatan,350,BOX-01,1,Penerima Demo 267,Jl. Simulasi Blok 4 No. 267,Reguler
+LOAD01,LOAD-0268,Solo,400,BOX-01,1,Penerima Demo 268,Jl. Simulasi Blok 5 No. 268,Ekspres
+LOAD01,LOAD-0269,Medan,450,BOX-01,1,Penerima Demo 269,Jl. Simulasi Blok 6 No. 269,Hemat
+LOAD01,LOAD-0270,Semarang,500,BOX-01,1,Penerima Demo 270,Jl. Simulasi Blok 7 No. 270,Reguler
+LOAD01,LOAD-0271,Surabaya,550,BOX-01,1,Penerima Demo 271,Jl. Simulasi Blok 8 No. 271,Ekspres
+LOAD01,LOAD-0272,Bekasi,600,BOX-01,1,Penerima Demo 272,Jl. Simulasi Blok 9 No. 272,Hemat
+LOAD01,LOAD-0273,Bandung,650,BOX-01,1,Penerima Demo 273,Jl. Simulasi Blok 10 No. 273,Reguler
+LOAD01,LOAD-0274,Bogor,700,BOX-01,1,Penerima Demo 274,Jl. Simulasi Blok 11 No. 274,Ekspres
+LOAD01,LOAD-0275,Jakarta Selatan,750,BOX-01,1,Penerima Demo 275,Jl. Simulasi Blok 12 No. 275,Hemat
+LOAD01,LOAD-0276,Solo,800,BOX-01,1,Penerima Demo 276,Jl. Simulasi Blok 1 No. 276,Reguler
+LOAD01,LOAD-0277,Medan,850,BOX-01,1,Penerima Demo 277,Jl. Simulasi Blok 2 No. 277,Ekspres
+LOAD01,LOAD-0278,Semarang,900,BOX-01,1,Penerima Demo 278,Jl. Simulasi Blok 3 No. 278,Hemat
+LOAD01,LOAD-0279,Surabaya,950,BOX-01,1,Penerima Demo 279,Jl. Simulasi Blok 4 No. 279,Reguler
+LOAD01,LOAD-0280,Bekasi,1000,BOX-01,1,Penerima Demo 280,Jl. Simulasi Blok 5 No. 280,Ekspres
+LOAD01,LOAD-0281,Bandung,1050,BOX-01,1,Penerima Demo 281,Jl. Simulasi Blok 6 No. 281,Hemat
+LOAD01,LOAD-0282,Bogor,1100,BOX-01,1,Penerima Demo 282,Jl. Simulasi Blok 7 No. 282,Reguler
+LOAD01,LOAD-0283,Jakarta Selatan,1150,BOX-01,1,Penerima Demo 283,Jl. Simulasi Blok 8 No. 283,Ekspres
+LOAD01,LOAD-0284,Solo,1200,BOX-01,1,Penerima Demo 284,Jl. Simulasi Blok 9 No. 284,Hemat
+LOAD01,LOAD-0285,Medan,1250,BOX-01,1,Penerima Demo 285,Jl. Simulasi Blok 10 No. 285,Reguler
+LOAD01,LOAD-0286,Semarang,1300,BOX-01,1,Penerima Demo 286,Jl. Simulasi Blok 11 No. 286,Ekspres
+LOAD01,LOAD-0287,Surabaya,1350,BOX-01,1,Penerima Demo 287,Jl. Simulasi Blok 12 No. 287,Hemat
+LOAD01,LOAD-0288,Bekasi,200,BOX-01,1,Penerima Demo 288,Jl. Simulasi Blok 1 No. 288,Reguler
+LOAD01,LOAD-0289,Bandung,250,BOX-01,1,Penerima Demo 289,Jl. Simulasi Blok 2 No. 289,Ekspres
+LOAD01,LOAD-0290,Bogor,300,BOX-01,1,Penerima Demo 290,Jl. Simulasi Blok 3 No. 290,Hemat
+LOAD01,LOAD-0291,Jakarta Selatan,350,BOX-01,1,Penerima Demo 291,Jl. Simulasi Blok 4 No. 291,Reguler
+LOAD01,LOAD-0292,Solo,400,BOX-01,1,Penerima Demo 292,Jl. Simulasi Blok 5 No. 292,Ekspres
+LOAD01,LOAD-0293,Medan,450,BOX-01,1,Penerima Demo 293,Jl. Simulasi Blok 6 No. 293,Hemat
+LOAD01,LOAD-0294,Semarang,500,BOX-01,1,Penerima Demo 294,Jl. Simulasi Blok 7 No. 294,Reguler
+LOAD01,LOAD-0295,Surabaya,550,BOX-01,1,Penerima Demo 295,Jl. Simulasi Blok 8 No. 295,Ekspres
+LOAD01,LOAD-0296,Bekasi,600,BOX-01,1,Penerima Demo 296,Jl. Simulasi Blok 9 No. 296,Hemat
+LOAD01,LOAD-0297,Bandung,650,BOX-01,1,Penerima Demo 297,Jl. Simulasi Blok 10 No. 297,Reguler
+LOAD01,LOAD-0298,Bogor,700,BOX-01,1,Penerima Demo 298,Jl. Simulasi Blok 11 No. 298,Ekspres
+LOAD01,LOAD-0299,Jakarta Selatan,750,BOX-01,1,Penerima Demo 299,Jl. Simulasi Blok 12 No. 299,Hemat
+LOAD01,LOAD-0300,Solo,800,BOX-01,1,Penerima Demo 300,Jl. Simulasi Blok 1 No. 300,Reguler
+LOAD01,LOAD-0301,Medan,850,BOX-01,1,Penerima Demo 301,Jl. Simulasi Blok 2 No. 301,Ekspres
+LOAD01,LOAD-0302,Semarang,900,BOX-01,1,Penerima Demo 302,Jl. Simulasi Blok 3 No. 302,Hemat
+LOAD01,LOAD-0303,Surabaya,950,BOX-01,1,Penerima Demo 303,Jl. Simulasi Blok 4 No. 303,Reguler
+LOAD01,LOAD-0304,Bekasi,1000,BOX-01,1,Penerima Demo 304,Jl. Simulasi Blok 5 No. 304,Ekspres
+LOAD01,LOAD-0305,Bandung,1050,BOX-01,1,Penerima Demo 305,Jl. Simulasi Blok 6 No. 305,Hemat
+LOAD01,LOAD-0306,Bogor,1100,BOX-01,1,Penerima Demo 306,Jl. Simulasi Blok 7 No. 306,Reguler
+LOAD01,LOAD-0307,Jakarta Selatan,1150,BOX-01,1,Penerima Demo 307,Jl. Simulasi Blok 8 No. 307,Ekspres
+LOAD01,LOAD-0308,Solo,1200,BOX-01,1,Penerima Demo 308,Jl. Simulasi Blok 9 No. 308,Hemat
+LOAD01,LOAD-0309,Medan,1250,BOX-01,1,Penerima Demo 309,Jl. Simulasi Blok 10 No. 309,Reguler
+LOAD01,LOAD-0310,Semarang,1300,BOX-01,1,Penerima Demo 310,Jl. Simulasi Blok 11 No. 310,Ekspres
+LOAD01,LOAD-0311,Surabaya,1350,BOX-01,1,Penerima Demo 311,Jl. Simulasi Blok 12 No. 311,Hemat
+LOAD01,LOAD-0312,Bekasi,200,BOX-01,1,Penerima Demo 312,Jl. Simulasi Blok 1 No. 312,Reguler
+LOAD01,LOAD-0313,Bandung,250,BOX-01,1,Penerima Demo 313,Jl. Simulasi Blok 2 No. 313,Ekspres
+LOAD01,LOAD-0314,Bogor,300,BOX-01,1,Penerima Demo 314,Jl. Simulasi Blok 3 No. 314,Hemat
+LOAD01,LOAD-0315,Jakarta Selatan,350,BOX-01,1,Penerima Demo 315,Jl. Simulasi Blok 4 No. 315,Reguler
+LOAD01,LOAD-0316,Solo,400,BOX-01,1,Penerima Demo 316,Jl. Simulasi Blok 5 No. 316,Ekspres
+LOAD01,LOAD-0317,Medan,450,BOX-01,1,Penerima Demo 317,Jl. Simulasi Blok 6 No. 317,Hemat
+LOAD01,LOAD-0318,Semarang,500,BOX-01,1,Penerima Demo 318,Jl. Simulasi Blok 7 No. 318,Reguler
+LOAD01,LOAD-0319,Surabaya,550,BOX-01,1,Penerima Demo 319,Jl. Simulasi Blok 8 No. 319,Ekspres
+LOAD01,LOAD-0320,Bekasi,600,BOX-01,1,Penerima Demo 320,Jl. Simulasi Blok 9 No. 320,Hemat
+LOAD01,LOAD-0321,Bandung,650,BOX-01,1,Penerima Demo 321,Jl. Simulasi Blok 10 No. 321,Reguler
+LOAD01,LOAD-0322,Bogor,700,BOX-01,1,Penerima Demo 322,Jl. Simulasi Blok 11 No. 322,Ekspres
+LOAD01,LOAD-0323,Jakarta Selatan,750,BOX-01,1,Penerima Demo 323,Jl. Simulasi Blok 12 No. 323,Hemat
+LOAD01,LOAD-0324,Solo,800,BOX-01,1,Penerima Demo 324,Jl. Simulasi Blok 1 No. 324,Reguler
+LOAD01,LOAD-0325,Medan,850,BOX-01,1,Penerima Demo 325,Jl. Simulasi Blok 2 No. 325,Ekspres
+LOAD01,LOAD-0326,Semarang,900,BOX-01,1,Penerima Demo 326,Jl. Simulasi Blok 3 No. 326,Hemat
+LOAD01,LOAD-0327,Surabaya,950,BOX-01,1,Penerima Demo 327,Jl. Simulasi Blok 4 No. 327,Reguler
+LOAD01,LOAD-0328,Bekasi,1000,BOX-01,1,Penerima Demo 328,Jl. Simulasi Blok 5 No. 328,Ekspres
+LOAD01,LOAD-0329,Bandung,1050,BOX-01,1,Penerima Demo 329,Jl. Simulasi Blok 6 No. 329,Hemat
+LOAD01,LOAD-0330,Bogor,1100,BOX-01,1,Penerima Demo 330,Jl. Simulasi Blok 7 No. 330,Reguler
+LOAD01,LOAD-0331,Jakarta Selatan,1150,BOX-01,1,Penerima Demo 331,Jl. Simulasi Blok 8 No. 331,Ekspres
+LOAD01,LOAD-0332,Solo,1200,BOX-01,1,Penerima Demo 332,Jl. Simulasi Blok 9 No. 332,Hemat
+LOAD01,LOAD-0333,Medan,1250,BOX-01,1,Penerima Demo 333,Jl. Simulasi Blok 10 No. 333,Reguler
+LOAD01,LOAD-0334,Semarang,1300,BOX-01,1,Penerima Demo 334,Jl. Simulasi Blok 11 No. 334,Ekspres
+LOAD01,LOAD-0335,Surabaya,1350,BOX-01,1,Penerima Demo 335,Jl. Simulasi Blok 12 No. 335,Hemat
+LOAD01,LOAD-0336,Bekasi,200,BOX-01,1,Penerima Demo 336,Jl. Simulasi Blok 1 No. 336,Reguler
+LOAD01,LOAD-0337,Bandung,250,BOX-01,1,Penerima Demo 337,Jl. Simulasi Blok 2 No. 337,Ekspres
+LOAD01,LOAD-0338,Bogor,300,BOX-01,1,Penerima Demo 338,Jl. Simulasi Blok 3 No. 338,Hemat
+LOAD01,LOAD-0339,Jakarta Selatan,350,BOX-01,1,Penerima Demo 339,Jl. Simulasi Blok 4 No. 339,Reguler
+LOAD01,LOAD-0340,Solo,400,BOX-01,1,Penerima Demo 340,Jl. Simulasi Blok 5 No. 340,Ekspres
+LOAD01,LOAD-0341,Medan,450,BOX-01,1,Penerima Demo 341,Jl. Simulasi Blok 6 No. 341,Hemat
+LOAD01,LOAD-0342,Semarang,500,BOX-01,1,Penerima Demo 342,Jl. Simulasi Blok 7 No. 342,Reguler
+LOAD01,LOAD-0343,Surabaya,550,BOX-01,1,Penerima Demo 343,Jl. Simulasi Blok 8 No. 343,Ekspres
+LOAD01,LOAD-0344,Bekasi,600,BOX-01,1,Penerima Demo 344,Jl. Simulasi Blok 9 No. 344,Hemat
+LOAD01,LOAD-0345,Bandung,650,BOX-01,1,Penerima Demo 345,Jl. Simulasi Blok 10 No. 345,Reguler
+LOAD01,LOAD-0346,Bogor,700,BOX-01,1,Penerima Demo 346,Jl. Simulasi Blok 11 No. 346,Ekspres
+LOAD01,LOAD-0347,Jakarta Selatan,750,BOX-01,1,Penerima Demo 347,Jl. Simulasi Blok 12 No. 347,Hemat
+LOAD01,LOAD-0348,Solo,800,BOX-01,1,Penerima Demo 348,Jl. Simulasi Blok 1 No. 348,Reguler
+LOAD01,LOAD-0349,Medan,850,BOX-01,1,Penerima Demo 349,Jl. Simulasi Blok 2 No. 349,Ekspres
+LOAD01,LOAD-0350,Semarang,900,BOX-01,1,Penerima Demo 350,Jl. Simulasi Blok 3 No. 350,Hemat
+LOAD01,LOAD-0351,Surabaya,950,BOX-01,1,Penerima Demo 351,Jl. Simulasi Blok 4 No. 351,Reguler
+LOAD01,LOAD-0352,Bekasi,1000,BOX-01,1,Penerima Demo 352,Jl. Simulasi Blok 5 No. 352,Ekspres
+LOAD01,LOAD-0353,Bandung,1050,BOX-01,1,Penerima Demo 353,Jl. Simulasi Blok 6 No. 353,Hemat
+LOAD01,LOAD-0354,Bogor,1100,BOX-01,1,Penerima Demo 354,Jl. Simulasi Blok 7 No. 354,Reguler
+LOAD01,LOAD-0355,Jakarta Selatan,1150,BOX-01,1,Penerima Demo 355,Jl. Simulasi Blok 8 No. 355,Ekspres
+LOAD01,LOAD-0356,Solo,1200,BOX-01,1,Penerima Demo 356,Jl. Simulasi Blok 9 No. 356,Hemat
+LOAD01,LOAD-0357,Medan,1250,BOX-01,1,Penerima Demo 357,Jl. Simulasi Blok 10 No. 357,Reguler
+LOAD01,LOAD-0358,Semarang,1300,BOX-01,1,Penerima Demo 358,Jl. Simulasi Blok 11 No. 358,Ekspres
+LOAD01,LOAD-0359,Surabaya,1350,BOX-01,1,Penerima Demo 359,Jl. Simulasi Blok 12 No. 359,Hemat
+LOAD01,LOAD-0360,Bekasi,200,BOX-01,1,Penerima Demo 360,Jl. Simulasi Blok 1 No. 360,Reguler
+LOAD01,LOAD-0361,Bandung,250,BOX-01,1,Penerima Demo 361,Jl. Simulasi Blok 2 No. 361,Ekspres
+LOAD01,LOAD-0362,Bogor,300,BOX-01,1,Penerima Demo 362,Jl. Simulasi Blok 3 No. 362,Hemat
+LOAD01,LOAD-0363,Jakarta Selatan,350,BOX-01,1,Penerima Demo 363,Jl. Simulasi Blok 4 No. 363,Reguler
+LOAD01,LOAD-0364,Solo,400,BOX-01,1,Penerima Demo 364,Jl. Simulasi Blok 5 No. 364,Ekspres
+LOAD01,LOAD-0365,Medan,450,BOX-01,1,Penerima Demo 365,Jl. Simulasi Blok 6 No. 365,Hemat
+LOAD01,LOAD-0366,Semarang,500,BOX-01,1,Penerima Demo 366,Jl. Simulasi Blok 7 No. 366,Reguler
+LOAD01,LOAD-0367,Surabaya,550,BOX-01,1,Penerima Demo 367,Jl. Simulasi Blok 8 No. 367,Ekspres
+LOAD01,LOAD-0368,Bekasi,600,BOX-01,1,Penerima Demo 368,Jl. Simulasi Blok 9 No. 368,Hemat
+LOAD01,LOAD-0369,Bandung,650,BOX-01,1,Penerima Demo 369,Jl. Simulasi Blok 10 No. 369,Reguler
+LOAD01,LOAD-0370,Bogor,700,BOX-01,1,Penerima Demo 370,Jl. Simulasi Blok 11 No. 370,Ekspres
+LOAD01,LOAD-0371,Jakarta Selatan,750,BOX-01,1,Penerima Demo 371,Jl. Simulasi Blok 12 No. 371,Hemat
+LOAD01,LOAD-0372,Solo,800,BOX-01,1,Penerima Demo 372,Jl. Simulasi Blok 1 No. 372,Reguler
+LOAD01,LOAD-0373,Medan,850,BOX-01,1,Penerima Demo 373,Jl. Simulasi Blok 2 No. 373,Ekspres
+LOAD01,LOAD-0374,Semarang,900,BOX-01,1,Penerima Demo 374,Jl. Simulasi Blok 3 No. 374,Hemat
+LOAD01,LOAD-0375,Surabaya,950,BOX-01,1,Penerima Demo 375,Jl. Simulasi Blok 4 No. 375,Reguler
+LOAD01,LOAD-0376,Bekasi,1000,BOX-01,1,Penerima Demo 376,Jl. Simulasi Blok 5 No. 376,Ekspres
+LOAD01,LOAD-0377,Bandung,1050,BOX-01,1,Penerima Demo 377,Jl. Simulasi Blok 6 No. 377,Hemat
+LOAD01,LOAD-0378,Bogor,1100,BOX-01,1,Penerima Demo 378,Jl. Simulasi Blok 7 No. 378,Reguler
+LOAD01,LOAD-0379,Jakarta Selatan,1150,BOX-01,1,Penerima Demo 379,Jl. Simulasi Blok 8 No. 379,Ekspres
+LOAD01,LOAD-0380,Solo,1200,BOX-01,1,Penerima Demo 380,Jl. Simulasi Blok 9 No. 380,Hemat
+LOAD01,LOAD-0381,Medan,1250,BOX-01,1,Penerima Demo 381,Jl. Simulasi Blok 10 No. 381,Reguler
+LOAD01,LOAD-0382,Semarang,1300,BOX-01,1,Penerima Demo 382,Jl. Simulasi Blok 11 No. 382,Ekspres
+LOAD01,LOAD-0383,Surabaya,1350,BOX-01,1,Penerima Demo 383,Jl. Simulasi Blok 12 No. 383,Hemat
+LOAD01,LOAD-0384,Bekasi,200,BOX-01,1,Penerima Demo 384,Jl. Simulasi Blok 1 No. 384,Reguler
+LOAD01,LOAD-0385,Bandung,250,BOX-01,1,Penerima Demo 385,Jl. Simulasi Blok 2 No. 385,Ekspres
+LOAD01,LOAD-0386,Bogor,300,BOX-01,1,Penerima Demo 386,Jl. Simulasi Blok 3 No. 386,Hemat
+LOAD01,LOAD-0387,Jakarta Selatan,350,BOX-01,1,Penerima Demo 387,Jl. Simulasi Blok 4 No. 387,Reguler
+LOAD01,LOAD-0388,Solo,400,BOX-01,1,Penerima Demo 388,Jl. Simulasi Blok 5 No. 388,Ekspres
+LOAD01,LOAD-0389,Medan,450,BOX-01,1,Penerima Demo 389,Jl. Simulasi Blok 6 No. 389,Hemat
+LOAD01,LOAD-0390,Semarang,500,BOX-01,1,Penerima Demo 390,Jl. Simulasi Blok 7 No. 390,Reguler
+LOAD01,LOAD-0391,Surabaya,550,BOX-01,1,Penerima Demo 391,Jl. Simulasi Blok 8 No. 391,Ekspres
+LOAD01,LOAD-0392,Bekasi,600,BOX-01,1,Penerima Demo 392,Jl. Simulasi Blok 9 No. 392,Hemat
+LOAD01,LOAD-0393,Bandung,650,BOX-01,1,Penerima Demo 393,Jl. Simulasi Blok 10 No. 393,Reguler
+LOAD01,LOAD-0394,Bogor,700,BOX-01,1,Penerima Demo 394,Jl. Simulasi Blok 11 No. 394,Ekspres
+LOAD01,LOAD-0395,Jakarta Selatan,750,BOX-01,1,Penerima Demo 395,Jl. Simulasi Blok 12 No. 395,Hemat
+LOAD01,LOAD-0396,Solo,800,BOX-01,1,Penerima Demo 396,Jl. Simulasi Blok 1 No. 396,Reguler
+LOAD01,LOAD-0397,Medan,850,BOX-01,1,Penerima Demo 397,Jl. Simulasi Blok 2 No. 397,Ekspres
+LOAD01,LOAD-0398,Semarang,900,BOX-01,1,Penerima Demo 398,Jl. Simulasi Blok 3 No. 398,Hemat
+LOAD01,LOAD-0399,Surabaya,950,BOX-01,1,Penerima Demo 399,Jl. Simulasi Blok 4 No. 399,Reguler
+LOAD01,LOAD-0400,Bekasi,1000,BOX-01,1,Penerima Demo 400,Jl. Simulasi Blok 5 No. 400,Ekspres
+LOAD01,LOAD-0401,Bandung,1050,BOX-01,1,Penerima Demo 401,Jl. Simulasi Blok 6 No. 401,Hemat
+LOAD01,LOAD-0402,Bogor,1100,BOX-01,1,Penerima Demo 402,Jl. Simulasi Blok 7 No. 402,Reguler
+LOAD01,LOAD-0403,Jakarta Selatan,1150,BOX-01,1,Penerima Demo 403,Jl. Simulasi Blok 8 No. 403,Ekspres
+LOAD01,LOAD-0404,Solo,1200,BOX-01,1,Penerima Demo 404,Jl. Simulasi Blok 9 No. 404,Hemat
+LOAD01,LOAD-0405,Medan,1250,BOX-01,1,Penerima Demo 405,Jl. Simulasi Blok 10 No. 405,Reguler
+LOAD01,LOAD-0406,Semarang,1300,BOX-01,1,Penerima Demo 406,Jl. Simulasi Blok 11 No. 406,Ekspres
+LOAD01,LOAD-0407,Surabaya,1350,BOX-01,1,Penerima Demo 407,Jl. Simulasi Blok 12 No. 407,Hemat
+LOAD01,LOAD-0408,Bekasi,200,BOX-01,1,Penerima Demo 408,Jl. Simulasi Blok 1 No. 408,Reguler
+LOAD01,LOAD-0409,Bandung,250,BOX-01,1,Penerima Demo 409,Jl. Simulasi Blok 2 No. 409,Ekspres
+LOAD01,LOAD-0410,Bogor,300,BOX-01,1,Penerima Demo 410,Jl. Simulasi Blok 3 No. 410,Hemat
+LOAD01,LOAD-0411,Jakarta Selatan,350,BOX-01,1,Penerima Demo 411,Jl. Simulasi Blok 4 No. 411,Reguler
+LOAD01,LOAD-0412,Solo,400,BOX-01,1,Penerima Demo 412,Jl. Simulasi Blok 5 No. 412,Ekspres
+LOAD01,LOAD-0413,Medan,450,BOX-01,1,Penerima Demo 413,Jl. Simulasi Blok 6 No. 413,Hemat
+LOAD01,LOAD-0414,Semarang,500,BOX-01,1,Penerima Demo 414,Jl. Simulasi Blok 7 No. 414,Reguler
+LOAD01,LOAD-0415,Surabaya,550,BOX-01,1,Penerima Demo 415,Jl. Simulasi Blok 8 No. 415,Ekspres
+LOAD01,LOAD-0416,Bekasi,600,BOX-01,1,Penerima Demo 416,Jl. Simulasi Blok 9 No. 416,Hemat
+LOAD01,LOAD-0417,Bandung,650,BOX-01,1,Penerima Demo 417,Jl. Simulasi Blok 10 No. 417,Reguler
+LOAD01,LOAD-0418,Bogor,700,BOX-01,1,Penerima Demo 418,Jl. Simulasi Blok 11 No. 418,Ekspres
+LOAD01,LOAD-0419,Jakarta Selatan,750,BOX-01,1,Penerima Demo 419,Jl. Simulasi Blok 12 No. 419,Hemat
+LOAD01,LOAD-0420,Solo,800,BOX-01,1,Penerima Demo 420,Jl. Simulasi Blok 1 No. 420,Reguler
+LOAD01,LOAD-0421,Medan,850,BOX-01,1,Penerima Demo 421,Jl. Simulasi Blok 2 No. 421,Ekspres
+LOAD01,LOAD-0422,Semarang,900,BOX-01,1,Penerima Demo 422,Jl. Simulasi Blok 3 No. 422,Hemat
+LOAD01,LOAD-0423,Surabaya,950,BOX-01,1,Penerima Demo 423,Jl. Simulasi Blok 4 No. 423,Reguler
+LOAD01,LOAD-0424,Bekasi,1000,BOX-01,1,Penerima Demo 424,Jl. Simulasi Blok 5 No. 424,Ekspres
+LOAD01,LOAD-0425,Bandung,1050,BOX-01,1,Penerima Demo 425,Jl. Simulasi Blok 6 No. 425,Hemat
+LOAD01,LOAD-0426,Bogor,1100,BOX-01,1,Penerima Demo 426,Jl. Simulasi Blok 7 No. 426,Reguler
+LOAD01,LOAD-0427,Jakarta Selatan,1150,BOX-01,1,Penerima Demo 427,Jl. Simulasi Blok 8 No. 427,Ekspres
+LOAD01,LOAD-0428,Solo,1200,BOX-01,1,Penerima Demo 428,Jl. Simulasi Blok 9 No. 428,Hemat
+LOAD01,LOAD-0429,Medan,1250,BOX-01,1,Penerima Demo 429,Jl. Simulasi Blok 10 No. 429,Reguler
+LOAD01,LOAD-0430,Semarang,1300,BOX-01,1,Penerima Demo 430,Jl. Simulasi Blok 11 No. 430,Ekspres
+LOAD01,LOAD-0431,Surabaya,1350,BOX-01,1,Penerima Demo 431,Jl. Simulasi Blok 12 No. 431,Hemat
+LOAD01,LOAD-0432,Bekasi,200,BOX-01,1,Penerima Demo 432,Jl. Simulasi Blok 1 No. 432,Reguler
+LOAD01,LOAD-0433,Bandung,250,BOX-01,1,Penerima Demo 433,Jl. Simulasi Blok 2 No. 433,Ekspres
+LOAD01,LOAD-0434,Bogor,300,BOX-01,1,Penerima Demo 434,Jl. Simulasi Blok 3 No. 434,Hemat
+LOAD01,LOAD-0435,Jakarta Selatan,350,BOX-01,1,Penerima Demo 435,Jl. Simulasi Blok 4 No. 435,Reguler
+LOAD01,LOAD-0436,Solo,400,BOX-01,1,Penerima Demo 436,Jl. Simulasi Blok 5 No. 436,Ekspres
+LOAD01,LOAD-0437,Medan,450,BOX-01,1,Penerima Demo 437,Jl. Simulasi Blok 6 No. 437,Hemat
+LOAD01,LOAD-0438,Semarang,500,BOX-01,1,Penerima Demo 438,Jl. Simulasi Blok 7 No. 438,Reguler
+LOAD01,LOAD-0439,Surabaya,550,BOX-01,1,Penerima Demo 439,Jl. Simulasi Blok 8 No. 439,Ekspres
+LOAD01,LOAD-0440,Bekasi,600,BOX-01,1,Penerima Demo 440,Jl. Simulasi Blok 9 No. 440,Hemat
+LOAD01,LOAD-0441,Bandung,650,BOX-01,1,Penerima Demo 441,Jl. Simulasi Blok 10 No. 441,Reguler
+LOAD01,LOAD-0442,Bogor,700,BOX-01,1,Penerima Demo 442,Jl. Simulasi Blok 11 No. 442,Ekspres
+LOAD01,LOAD-0443,Jakarta Selatan,750,BOX-01,1,Penerima Demo 443,Jl. Simulasi Blok 12 No. 443,Hemat
+LOAD01,LOAD-0444,Solo,800,BOX-01,1,Penerima Demo 444,Jl. Simulasi Blok 1 No. 444,Reguler
+LOAD01,LOAD-0445,Medan,850,BOX-01,1,Penerima Demo 445,Jl. Simulasi Blok 2 No. 445,Ekspres
+LOAD01,LOAD-0446,Semarang,900,BOX-01,1,Penerima Demo 446,Jl. Simulasi Blok 3 No. 446,Hemat
+LOAD01,LOAD-0447,Surabaya,950,BOX-01,1,Penerima Demo 447,Jl. Simulasi Blok 4 No. 447,Reguler
+LOAD01,LOAD-0448,Bekasi,1000,BOX-01,1,Penerima Demo 448,Jl. Simulasi Blok 5 No. 448,Ekspres
+LOAD01,LOAD-0449,Bandung,1050,BOX-01,1,Penerima Demo 449,Jl. Simulasi Blok 6 No. 449,Hemat
+LOAD01,LOAD-0450,Bogor,1100,BOX-01,1,Penerima Demo 450,Jl. Simulasi Blok 7 No. 450,Reguler
+LOAD01,LOAD-0451,Jakarta Selatan,1150,BOX-01,1,Penerima Demo 451,Jl. Simulasi Blok 8 No. 451,Ekspres
+LOAD01,LOAD-0452,Solo,1200,BOX-01,1,Penerima Demo 452,Jl. Simulasi Blok 9 No. 452,Hemat
+LOAD01,LOAD-0453,Medan,1250,BOX-01,1,Penerima Demo 453,Jl. Simulasi Blok 10 No. 453,Reguler
+LOAD01,LOAD-0454,Semarang,1300,BOX-01,1,Penerima Demo 454,Jl. Simulasi Blok 11 No. 454,Ekspres
+LOAD01,LOAD-0455,Surabaya,1350,BOX-01,1,Penerima Demo 455,Jl. Simulasi Blok 12 No. 455,Hemat
+LOAD01,LOAD-0456,Bekasi,200,BOX-01,1,Penerima Demo 456,Jl. Simulasi Blok 1 No. 456,Reguler
+LOAD01,LOAD-0457,Bandung,250,BOX-01,1,Penerima Demo 457,Jl. Simulasi Blok 2 No. 457,Ekspres
+LOAD01,LOAD-0458,Bogor,300,BOX-01,1,Penerima Demo 458,Jl. Simulasi Blok 3 No. 458,Hemat
+LOAD01,LOAD-0459,Jakarta Selatan,350,BOX-01,1,Penerima Demo 459,Jl. Simulasi Blok 4 No. 459,Reguler
+LOAD01,LOAD-0460,Solo,400,BOX-01,1,Penerima Demo 460,Jl. Simulasi Blok 5 No. 460,Ekspres
+LOAD01,LOAD-0461,Medan,450,BOX-01,1,Penerima Demo 461,Jl. Simulasi Blok 6 No. 461,Hemat
+LOAD01,LOAD-0462,Semarang,500,BOX-01,1,Penerima Demo 462,Jl. Simulasi Blok 7 No. 462,Reguler
+LOAD01,LOAD-0463,Surabaya,550,BOX-01,1,Penerima Demo 463,Jl. Simulasi Blok 8 No. 463,Ekspres
+LOAD01,LOAD-0464,Bekasi,600,BOX-01,1,Penerima Demo 464,Jl. Simulasi Blok 9 No. 464,Hemat
+LOAD01,LOAD-0465,Bandung,650,BOX-01,1,Penerima Demo 465,Jl. Simulasi Blok 10 No. 465,Reguler
+LOAD01,LOAD-0466,Bogor,700,BOX-01,1,Penerima Demo 466,Jl. Simulasi Blok 11 No. 466,Ekspres
+LOAD01,LOAD-0467,Jakarta Selatan,750,BOX-01,1,Penerima Demo 467,Jl. Simulasi Blok 12 No. 467,Hemat
+LOAD01,LOAD-0468,Solo,800,BOX-01,1,Penerima Demo 468,Jl. Simulasi Blok 1 No. 468,Reguler
+LOAD01,LOAD-0469,Medan,850,BOX-01,1,Penerima Demo 469,Jl. Simulasi Blok 2 No. 469,Ekspres
+LOAD01,LOAD-0470,Semarang,900,BOX-01,1,Penerima Demo 470,Jl. Simulasi Blok 3 No. 470,Hemat
+LOAD01,LOAD-0471,Surabaya,950,BOX-01,1,Penerima Demo 471,Jl. Simulasi Blok 4 No. 471,Reguler
+LOAD01,LOAD-0472,Bekasi,1000,BOX-01,1,Penerima Demo 472,Jl. Simulasi Blok 5 No. 472,Ekspres
+LOAD01,LOAD-0473,Bandung,1050,BOX-01,1,Penerima Demo 473,Jl. Simulasi Blok 6 No. 473,Hemat
+LOAD01,LOAD-0474,Bogor,1100,BOX-01,1,Penerima Demo 474,Jl. Simulasi Blok 7 No. 474,Reguler
+LOAD01,LOAD-0475,Jakarta Selatan,1150,BOX-01,1,Penerima Demo 475,Jl. Simulasi Blok 8 No. 475,Ekspres
+LOAD01,LOAD-0476,Solo,1200,BOX-01,1,Penerima Demo 476,Jl. Simulasi Blok 9 No. 476,Hemat
+LOAD01,LOAD-0477,Medan,1250,BOX-01,1,Penerima Demo 477,Jl. Simulasi Blok 10 No. 477,Reguler
+LOAD01,LOAD-0478,Semarang,1300,BOX-01,1,Penerima Demo 478,Jl. Simulasi Blok 11 No. 478,Ekspres
+LOAD01,LOAD-0479,Surabaya,1350,BOX-01,1,Penerima Demo 479,Jl. Simulasi Blok 12 No. 479,Hemat
+LOAD01,LOAD-0480,Bekasi,200,BOX-01,1,Penerima Demo 480,Jl. Simulasi Blok 1 No. 480,Reguler
+LOAD01,LOAD-0481,Bandung,250,BOX-01,1,Penerima Demo 481,Jl. Simulasi Blok 2 No. 481,Ekspres
+LOAD01,LOAD-0482,Bogor,300,BOX-01,1,Penerima Demo 482,Jl. Simulasi Blok 3 No. 482,Hemat
+LOAD01,LOAD-0483,Jakarta Selatan,350,BOX-01,1,Penerima Demo 483,Jl. Simulasi Blok 4 No. 483,Reguler
+LOAD01,LOAD-0484,Solo,400,BOX-01,1,Penerima Demo 484,Jl. Simulasi Blok 5 No. 484,Ekspres
+LOAD01,LOAD-0485,Medan,450,BOX-01,1,Penerima Demo 485,Jl. Simulasi Blok 6 No. 485,Hemat
+LOAD01,LOAD-0486,Semarang,500,BOX-01,1,Penerima Demo 486,Jl. Simulasi Blok 7 No. 486,Reguler
+LOAD01,LOAD-0487,Surabaya,550,BOX-01,1,Penerima Demo 487,Jl. Simulasi Blok 8 No. 487,Ekspres
+LOAD01,LOAD-0488,Bekasi,600,BOX-01,1,Penerima Demo 488,Jl. Simulasi Blok 9 No. 488,Hemat
+LOAD01,LOAD-0489,Bandung,650,BOX-01,1,Penerima Demo 489,Jl. Simulasi Blok 10 No. 489,Reguler
+LOAD01,LOAD-0490,Bogor,700,BOX-01,1,Penerima Demo 490,Jl. Simulasi Blok 11 No. 490,Ekspres
+LOAD01,LOAD-0491,Jakarta Selatan,750,BOX-01,1,Penerima Demo 491,Jl. Simulasi Blok 12 No. 491,Hemat
+LOAD01,LOAD-0492,Solo,800,BOX-01,1,Penerima Demo 492,Jl. Simulasi Blok 1 No. 492,Reguler
+LOAD01,LOAD-0493,Medan,850,BOX-01,1,Penerima Demo 493,Jl. Simulasi Blok 2 No. 493,Ekspres
+LOAD01,LOAD-0494,Semarang,900,BOX-01,1,Penerima Demo 494,Jl. Simulasi Blok 3 No. 494,Hemat
+LOAD01,LOAD-0495,Surabaya,950,BOX-01,1,Penerima Demo 495,Jl. Simulasi Blok 4 No. 495,Reguler
+LOAD01,LOAD-0496,Bekasi,1000,BOX-01,1,Penerima Demo 496,Jl. Simulasi Blok 5 No. 496,Ekspres
+LOAD01,LOAD-0497,Bandung,1050,BOX-01,1,Penerima Demo 497,Jl. Simulasi Blok 6 No. 497,Hemat
+LOAD01,LOAD-0498,Bogor,1100,BOX-01,1,Penerima Demo 498,Jl. Simulasi Blok 7 No. 498,Reguler
+LOAD01,LOAD-0499,Jakarta Selatan,1150,BOX-01,1,Penerima Demo 499,Jl. Simulasi Blok 8 No. 499,Ekspres
+LOAD01,LOAD-0500,Solo,1200,BOX-01,1,Penerima Demo 500,Jl. Simulasi Blok 9 No. 500,Hemat
+LOAD01,LOAD-0501,Medan,1250,BOX-01,1,Penerima Demo 501,Jl. Simulasi Blok 10 No. 501,Reguler
+LOAD01,LOAD-0502,Semarang,1300,BOX-01,1,Penerima Demo 502,Jl. Simulasi Blok 11 No. 502,Ekspres
+LOAD01,LOAD-0503,Surabaya,1350,BOX-01,1,Penerima Demo 503,Jl. Simulasi Blok 12 No. 503,Hemat
+LOAD01,LOAD-0504,Bekasi,200,BOX-01,1,Penerima Demo 504,Jl. Simulasi Blok 1 No. 504,Reguler
+LOAD01,LOAD-0505,Bandung,250,BOX-01,1,Penerima Demo 505,Jl. Simulasi Blok 2 No. 505,Ekspres
+LOAD01,LOAD-0506,Bogor,300,BOX-01,1,Penerima Demo 506,Jl. Simulasi Blok 3 No. 506,Hemat
+LOAD01,LOAD-0507,Jakarta Selatan,350,BOX-01,1,Penerima Demo 507,Jl. Simulasi Blok 4 No. 507,Reguler
+LOAD01,LOAD-0508,Solo,400,BOX-01,1,Penerima Demo 508,Jl. Simulasi Blok 5 No. 508,Ekspres
+LOAD01,LOAD-0509,Medan,450,BOX-01,1,Penerima Demo 509,Jl. Simulasi Blok 6 No. 509,Hemat
+LOAD01,LOAD-0510,Semarang,500,BOX-01,1,Penerima Demo 510,Jl. Simulasi Blok 7 No. 510,Reguler
+LOAD01,LOAD-0511,Surabaya,550,BOX-01,1,Penerima Demo 511,Jl. Simulasi Blok 8 No. 511,Ekspres
+LOAD01,LOAD-0512,Bekasi,600,BOX-01,1,Penerima Demo 512,Jl. Simulasi Blok 9 No. 512,Hemat
+LOAD01,LOAD-0513,Bandung,650,BOX-01,1,Penerima Demo 513,Jl. Simulasi Blok 10 No. 513,Reguler
+LOAD01,LOAD-0514,Bogor,700,BOX-01,1,Penerima Demo 514,Jl. Simulasi Blok 11 No. 514,Ekspres
+LOAD01,LOAD-0515,Jakarta Selatan,750,BOX-01,1,Penerima Demo 515,Jl. Simulasi Blok 12 No. 515,Hemat
+LOAD01,LOAD-0516,Solo,800,BOX-01,1,Penerima Demo 516,Jl. Simulasi Blok 1 No. 516,Reguler
+LOAD01,LOAD-0517,Medan,850,BOX-01,1,Penerima Demo 517,Jl. Simulasi Blok 2 No. 517,Ekspres
+LOAD01,LOAD-0518,Semarang,900,BOX-01,1,Penerima Demo 518,Jl. Simulasi Blok 3 No. 518,Hemat
+LOAD01,LOAD-0519,Surabaya,950,BOX-01,1,Penerima Demo 519,Jl. Simulasi Blok 4 No. 519,Reguler
+LOAD01,LOAD-0520,Bekasi,1000,BOX-01,1,Penerima Demo 520,Jl. Simulasi Blok 5 No. 520,Ekspres
+LOAD01,LOAD-0521,Bandung,1050,BOX-01,1,Penerima Demo 521,Jl. Simulasi Blok 6 No. 521,Hemat
+LOAD01,LOAD-0522,Bogor,1100,BOX-01,1,Penerima Demo 522,Jl. Simulasi Blok 7 No. 522,Reguler
+LOAD01,LOAD-0523,Jakarta Selatan,1150,BOX-01,1,Penerima Demo 523,Jl. Simulasi Blok 8 No. 523,Ekspres
+LOAD01,LOAD-0524,Solo,1200,BOX-01,1,Penerima Demo 524,Jl. Simulasi Blok 9 No. 524,Hemat
+LOAD01,LOAD-0525,Medan,1250,BOX-01,1,Penerima Demo 525,Jl. Simulasi Blok 10 No. 525,Reguler
+LOAD01,LOAD-0526,Semarang,1300,BOX-01,1,Penerima Demo 526,Jl. Simulasi Blok 11 No. 526,Ekspres
+LOAD01,LOAD-0527,Surabaya,1350,BOX-01,1,Penerima Demo 527,Jl. Simulasi Blok 12 No. 527,Hemat
+LOAD01,LOAD-0528,Bekasi,200,BOX-01,1,Penerima Demo 528,Jl. Simulasi Blok 1 No. 528,Reguler
+LOAD01,LOAD-0529,Bandung,250,BOX-01,1,Penerima Demo 529,Jl. Simulasi Blok 2 No. 529,Ekspres
+LOAD01,LOAD-0530,Bogor,300,BOX-01,1,Penerima Demo 530,Jl. Simulasi Blok 3 No. 530,Hemat
+LOAD01,LOAD-0531,Jakarta Selatan,350,BOX-01,1,Penerima Demo 531,Jl. Simulasi Blok 4 No. 531,Reguler
+LOAD01,LOAD-0532,Solo,400,BOX-01,1,Penerima Demo 532,Jl. Simulasi Blok 5 No. 532,Ekspres
+LOAD01,LOAD-0533,Medan,450,BOX-01,1,Penerima Demo 533,Jl. Simulasi Blok 6 No. 533,Hemat
+LOAD01,LOAD-0534,Semarang,500,BOX-01,1,Penerima Demo 534,Jl. Simulasi Blok 7 No. 534,Reguler
+LOAD01,LOAD-0535,Surabaya,550,BOX-01,1,Penerima Demo 535,Jl. Simulasi Blok 8 No. 535,Ekspres
+LOAD01,LOAD-0536,Bekasi,600,BOX-01,1,Penerima Demo 536,Jl. Simulasi Blok 9 No. 536,Hemat
+LOAD01,LOAD-0537,Bandung,650,BOX-01,1,Penerima Demo 537,Jl. Simulasi Blok 10 No. 537,Reguler
+LOAD01,LOAD-0538,Bogor,700,BOX-01,1,Penerima Demo 538,Jl. Simulasi Blok 11 No. 538,Ekspres
+LOAD01,LOAD-0539,Jakarta Selatan,750,BOX-01,1,Penerima Demo 539,Jl. Simulasi Blok 12 No. 539,Hemat
+LOAD01,LOAD-0540,Solo,800,BOX-01,1,Penerima Demo 540,Jl. Simulasi Blok 1 No. 540,Reguler
+LOAD01,LOAD-0541,Medan,850,BOX-01,1,Penerima Demo 541,Jl. Simulasi Blok 2 No. 541,Ekspres
+LOAD01,LOAD-0542,Semarang,900,BOX-01,1,Penerima Demo 542,Jl. Simulasi Blok 3 No. 542,Hemat
+LOAD01,LOAD-0543,Surabaya,950,BOX-01,1,Penerima Demo 543,Jl. Simulasi Blok 4 No. 543,Reguler
+LOAD01,LOAD-0544,Bekasi,1000,BOX-01,1,Penerima Demo 544,Jl. Simulasi Blok 5 No. 544,Ekspres
+LOAD01,LOAD-0545,Bandung,1050,BOX-01,1,Penerima Demo 545,Jl. Simulasi Blok 6 No. 545,Hemat
+LOAD01,LOAD-0546,Bogor,1100,BOX-01,1,Penerima Demo 546,Jl. Simulasi Blok 7 No. 546,Reguler
+LOAD01,LOAD-0547,Jakarta Selatan,1150,BOX-01,1,Penerima Demo 547,Jl. Simulasi Blok 8 No. 547,Ekspres
+LOAD01,LOAD-0548,Solo,1200,BOX-01,1,Penerima Demo 548,Jl. Simulasi Blok 9 No. 548,Hemat
+LOAD01,LOAD-0549,Medan,1250,BOX-01,1,Penerima Demo 549,Jl. Simulasi Blok 10 No. 549,Reguler
+LOAD01,LOAD-0550,Semarang,1300,BOX-01,1,Penerima Demo 550,Jl. Simulasi Blok 11 No. 550,Ekspres
+LOAD01,LOAD-0551,Surabaya,1350,BOX-01,1,Penerima Demo 551,Jl. Simulasi Blok 12 No. 551,Hemat
+LOAD01,LOAD-0552,Bekasi,200,BOX-01,1,Penerima Demo 552,Jl. Simulasi Blok 1 No. 552,Reguler
+LOAD01,LOAD-0553,Bandung,250,BOX-01,1,Penerima Demo 553,Jl. Simulasi Blok 2 No. 553,Ekspres
+LOAD01,LOAD-0554,Bogor,300,BOX-01,1,Penerima Demo 554,Jl. Simulasi Blok 3 No. 554,Hemat
+LOAD01,LOAD-0555,Jakarta Selatan,350,BOX-01,1,Penerima Demo 555,Jl. Simulasi Blok 4 No. 555,Reguler
+LOAD01,LOAD-0556,Solo,400,BOX-01,1,Penerima Demo 556,Jl. Simulasi Blok 5 No. 556,Ekspres
+LOAD01,LOAD-0557,Medan,450,BOX-01,1,Penerima Demo 557,Jl. Simulasi Blok 6 No. 557,Hemat
+LOAD01,LOAD-0558,Semarang,500,BOX-01,1,Penerima Demo 558,Jl. Simulasi Blok 7 No. 558,Reguler
+LOAD01,LOAD-0559,Surabaya,550,BOX-01,1,Penerima Demo 559,Jl. Simulasi Blok 8 No. 559,Ekspres
+LOAD01,LOAD-0560,Bekasi,600,BOX-01,1,Penerima Demo 560,Jl. Simulasi Blok 9 No. 560,Hemat
+LOAD01,LOAD-0561,Bandung,650,BOX-01,1,Penerima Demo 561,Jl. Simulasi Blok 10 No. 561,Reguler
+LOAD01,LOAD-0562,Bogor,700,BOX-01,1,Penerima Demo 562,Jl. Simulasi Blok 11 No. 562,Ekspres
+LOAD01,LOAD-0563,Jakarta Selatan,750,BOX-01,1,Penerima Demo 563,Jl. Simulasi Blok 12 No. 563,Hemat
+LOAD01,LOAD-0564,Solo,800,BOX-01,1,Penerima Demo 564,Jl. Simulasi Blok 1 No. 564,Reguler
+LOAD01,LOAD-0565,Medan,850,BOX-01,1,Penerima Demo 565,Jl. Simulasi Blok 2 No. 565,Ekspres
+LOAD01,LOAD-0566,Semarang,900,BOX-01,1,Penerima Demo 566,Jl. Simulasi Blok 3 No. 566,Hemat
+LOAD01,LOAD-0567,Surabaya,950,BOX-01,1,Penerima Demo 567,Jl. Simulasi Blok 4 No. 567,Reguler
+LOAD01,LOAD-0568,Bekasi,1000,BOX-01,1,Penerima Demo 568,Jl. Simulasi Blok 5 No. 568,Ekspres
+LOAD01,LOAD-0569,Bandung,1050,BOX-01,1,Penerima Demo 569,Jl. Simulasi Blok 6 No. 569,Hemat
+LOAD01,LOAD-0570,Bogor,1100,BOX-01,1,Penerima Demo 570,Jl. Simulasi Blok 7 No. 570,Reguler
+LOAD01,LOAD-0571,Jakarta Selatan,1150,BOX-01,1,Penerima Demo 571,Jl. Simulasi Blok 8 No. 571,Ekspres
+LOAD01,LOAD-0572,Solo,1200,BOX-01,1,Penerima Demo 572,Jl. Simulasi Blok 9 No. 572,Hemat
+LOAD01,LOAD-0573,Medan,1250,BOX-01,1,Penerima Demo 573,Jl. Simulasi Blok 10 No. 573,Reguler
+LOAD01,LOAD-0574,Semarang,1300,BOX-01,1,Penerima Demo 574,Jl. Simulasi Blok 11 No. 574,Ekspres
+LOAD01,LOAD-0575,Surabaya,1350,BOX-01,1,Penerima Demo 575,Jl. Simulasi Blok 12 No. 575,Hemat
+LOAD01,LOAD-0576,Bekasi,200,BOX-01,1,Penerima Demo 576,Jl. Simulasi Blok 1 No. 576,Reguler
+LOAD01,LOAD-0577,Bandung,250,BOX-01,1,Penerima Demo 577,Jl. Simulasi Blok 2 No. 577,Ekspres
+LOAD01,LOAD-0578,Bogor,300,BOX-01,1,Penerima Demo 578,Jl. Simulasi Blok 3 No. 578,Hemat
+LOAD01,LOAD-0579,Jakarta Selatan,350,BOX-01,1,Penerima Demo 579,Jl. Simulasi Blok 4 No. 579,Reguler
+LOAD01,LOAD-0580,Solo,400,BOX-01,1,Penerima Demo 580,Jl. Simulasi Blok 5 No. 580,Ekspres
+LOAD01,LOAD-0581,Medan,450,BOX-01,1,Penerima Demo 581,Jl. Simulasi Blok 6 No. 581,Hemat
+LOAD01,LOAD-0582,Semarang,500,BOX-01,1,Penerima Demo 582,Jl. Simulasi Blok 7 No. 582,Reguler
+LOAD01,LOAD-0583,Surabaya,550,BOX-01,1,Penerima Demo 583,Jl. Simulasi Blok 8 No. 583,Ekspres
+LOAD01,LOAD-0584,Bekasi,600,BOX-01,1,Penerima Demo 584,Jl. Simulasi Blok 9 No. 584,Hemat
+LOAD01,LOAD-0585,Bandung,650,BOX-01,1,Penerima Demo 585,Jl. Simulasi Blok 10 No. 585,Reguler
+LOAD01,LOAD-0586,Bogor,700,BOX-01,1,Penerima Demo 586,Jl. Simulasi Blok 11 No. 586,Ekspres
+LOAD01,LOAD-0587,Jakarta Selatan,750,BOX-01,1,Penerima Demo 587,Jl. Simulasi Blok 12 No. 587,Hemat
+LOAD01,LOAD-0588,Solo,800,BOX-01,1,Penerima Demo 588,Jl. Simulasi Blok 1 No. 588,Reguler
+LOAD01,LOAD-0589,Medan,850,BOX-01,1,Penerima Demo 589,Jl. Simulasi Blok 2 No. 589,Ekspres
+LOAD01,LOAD-0590,Semarang,900,BOX-01,1,Penerima Demo 590,Jl. Simulasi Blok 3 No. 590,Hemat
+LOAD01,LOAD-0591,Surabaya,950,BOX-01,1,Penerima Demo 591,Jl. Simulasi Blok 4 No. 591,Reguler
+LOAD01,LOAD-0592,Bekasi,1000,BOX-01,1,Penerima Demo 592,Jl. Simulasi Blok 5 No. 592,Ekspres
+LOAD01,LOAD-0593,Bandung,1050,BOX-01,1,Penerima Demo 593,Jl. Simulasi Blok 6 No. 593,Hemat
+LOAD01,LOAD-0594,Bogor,1100,BOX-01,1,Penerima Demo 594,Jl. Simulasi Blok 7 No. 594,Reguler
+LOAD01,LOAD-0595,Jakarta Selatan,1150,BOX-01,1,Penerima Demo 595,Jl. Simulasi Blok 8 No. 595,Ekspres
+LOAD01,LOAD-0596,Solo,1200,BOX-01,1,Penerima Demo 596,Jl. Simulasi Blok 9 No. 596,Hemat
+LOAD01,LOAD-0597,Medan,1250,BOX-01,1,Penerima Demo 597,Jl. Simulasi Blok 10 No. 597,Reguler
+LOAD01,LOAD-0598,Semarang,1300,BOX-01,1,Penerima Demo 598,Jl. Simulasi Blok 11 No. 598,Ekspres
+LOAD01,LOAD-0599,Surabaya,1350,BOX-01,1,Penerima Demo 599,Jl. Simulasi Blok 12 No. 599,Hemat
+LOAD01,LOAD-0600,Bekasi,200,BOX-01,1,Penerima Demo 600,Jl. Simulasi Blok 1 No. 600,Reguler
+LOAD01,LOAD-0601,Bandung,250,BOX-01,1,Penerima Demo 601,Jl. Simulasi Blok 2 No. 601,Ekspres
+LOAD01,LOAD-0602,Bogor,300,BOX-01,1,Penerima Demo 602,Jl. Simulasi Blok 3 No. 602,Hemat
+LOAD01,LOAD-0603,Jakarta Selatan,350,BOX-01,1,Penerima Demo 603,Jl. Simulasi Blok 4 No. 603,Reguler
+LOAD01,LOAD-0604,Solo,400,BOX-01,1,Penerima Demo 604,Jl. Simulasi Blok 5 No. 604,Ekspres
+LOAD01,LOAD-0605,Medan,450,BOX-01,1,Penerima Demo 605,Jl. Simulasi Blok 6 No. 605,Hemat
+LOAD01,LOAD-0606,Semarang,500,BOX-01,1,Penerima Demo 606,Jl. Simulasi Blok 7 No. 606,Reguler
+LOAD01,LOAD-0607,Surabaya,550,BOX-01,1,Penerima Demo 607,Jl. Simulasi Blok 8 No. 607,Ekspres
+LOAD01,LOAD-0608,Bekasi,600,BOX-01,1,Penerima Demo 608,Jl. Simulasi Blok 9 No. 608,Hemat
+LOAD01,LOAD-0609,Bandung,650,BOX-01,1,Penerima Demo 609,Jl. Simulasi Blok 10 No. 609,Reguler
+LOAD01,LOAD-0610,Bogor,700,BOX-01,1,Penerima Demo 610,Jl. Simulasi Blok 11 No. 610,Ekspres
+LOAD01,LOAD-0611,Jakarta Selatan,750,BOX-01,1,Penerima Demo 611,Jl. Simulasi Blok 12 No. 611,Hemat
+LOAD01,LOAD-0612,Solo,800,BOX-01,1,Penerima Demo 612,Jl. Simulasi Blok 1 No. 612,Reguler
+LOAD01,LOAD-0613,Medan,850,BOX-01,1,Penerima Demo 613,Jl. Simulasi Blok 2 No. 613,Ekspres
+LOAD01,LOAD-0614,Semarang,900,BOX-01,1,Penerima Demo 614,Jl. Simulasi Blok 3 No. 614,Hemat
+LOAD01,LOAD-0615,Surabaya,950,BOX-01,1,Penerima Demo 615,Jl. Simulasi Blok 4 No. 615,Reguler
+LOAD01,LOAD-0616,Bekasi,1000,BOX-01,1,Penerima Demo 616,Jl. Simulasi Blok 5 No. 616,Ekspres
+LOAD01,LOAD-0617,Bandung,1050,BOX-01,1,Penerima Demo 617,Jl. Simulasi Blok 6 No. 617,Hemat
+LOAD01,LOAD-0618,Bogor,1100,BOX-01,1,Penerima Demo 618,Jl. Simulasi Blok 7 No. 618,Reguler
+LOAD01,LOAD-0619,Jakarta Selatan,1150,BOX-01,1,Penerima Demo 619,Jl. Simulasi Blok 8 No. 619,Ekspres
+LOAD01,LOAD-0620,Solo,1200,BOX-01,1,Penerima Demo 620,Jl. Simulasi Blok 9 No. 620,Hemat
+LOAD01,LOAD-0621,Medan,1250,BOX-01,1,Penerima Demo 621,Jl. Simulasi Blok 10 No. 621,Reguler
+LOAD01,LOAD-0622,Semarang,1300,BOX-01,1,Penerima Demo 622,Jl. Simulasi Blok 11 No. 622,Ekspres
+LOAD01,LOAD-0623,Surabaya,1350,BOX-01,1,Penerima Demo 623,Jl. Simulasi Blok 12 No. 623,Hemat
+LOAD01,LOAD-0624,Bekasi,200,BOX-01,1,Penerima Demo 624,Jl. Simulasi Blok 1 No. 624,Reguler
+LOAD01,LOAD-0625,Bandung,250,BOX-01,1,Penerima Demo 625,Jl. Simulasi Blok 2 No. 625,Ekspres
+LOAD01,LOAD-0626,Bogor,300,BOX-01,1,Penerima Demo 626,Jl. Simulasi Blok 3 No. 626,Hemat
+LOAD01,LOAD-0627,Jakarta Selatan,350,BOX-01,1,Penerima Demo 627,Jl. Simulasi Blok 4 No. 627,Reguler
+LOAD01,LOAD-0628,Solo,400,BOX-01,1,Penerima Demo 628,Jl. Simulasi Blok 5 No. 628,Ekspres
+LOAD01,LOAD-0629,Medan,450,BOX-01,1,Penerima Demo 629,Jl. Simulasi Blok 6 No. 629,Hemat
+LOAD01,LOAD-0630,Semarang,500,BOX-01,1,Penerima Demo 630,Jl. Simulasi Blok 7 No. 630,Reguler
+LOAD01,LOAD-0631,Surabaya,550,BOX-01,1,Penerima Demo 631,Jl. Simulasi Blok 8 No. 631,Ekspres
+LOAD01,LOAD-0632,Bekasi,600,BOX-01,1,Penerima Demo 632,Jl. Simulasi Blok 9 No. 632,Hemat
+LOAD01,LOAD-0633,Bandung,650,BOX-01,1,Penerima Demo 633,Jl. Simulasi Blok 10 No. 633,Reguler
+LOAD01,LOAD-0634,Bogor,700,BOX-01,1,Penerima Demo 634,Jl. Simulasi Blok 11 No. 634,Ekspres
+LOAD01,LOAD-0635,Jakarta Selatan,750,BOX-01,1,Penerima Demo 635,Jl. Simulasi Blok 12 No. 635,Hemat
+LOAD01,LOAD-0636,Solo,800,BOX-01,1,Penerima Demo 636,Jl. Simulasi Blok 1 No. 636,Reguler
+LOAD01,LOAD-0637,Medan,850,BOX-01,1,Penerima Demo 637,Jl. Simulasi Blok 2 No. 637,Ekspres
+LOAD01,LOAD-0638,Semarang,900,BOX-01,1,Penerima Demo 638,Jl. Simulasi Blok 3 No. 638,Hemat
+LOAD01,LOAD-0639,Surabaya,950,BOX-01,1,Penerima Demo 639,Jl. Simulasi Blok 4 No. 639,Reguler
+LOAD01,LOAD-0640,Bekasi,1000,BOX-01,1,Penerima Demo 640,Jl. Simulasi Blok 5 No. 640,Ekspres
+LOAD01,LOAD-0641,Bandung,1050,BOX-01,1,Penerima Demo 641,Jl. Simulasi Blok 6 No. 641,Hemat
+LOAD01,LOAD-0642,Bogor,1100,BOX-01,1,Penerima Demo 642,Jl. Simulasi Blok 7 No. 642,Reguler
+LOAD01,LOAD-0643,Jakarta Selatan,1150,BOX-01,1,Penerima Demo 643,Jl. Simulasi Blok 8 No. 643,Ekspres
+LOAD01,LOAD-0644,Solo,1200,BOX-01,1,Penerima Demo 644,Jl. Simulasi Blok 9 No. 644,Hemat
+LOAD01,LOAD-0645,Medan,1250,BOX-01,1,Penerima Demo 645,Jl. Simulasi Blok 10 No. 645,Reguler
+LOAD01,LOAD-0646,Semarang,1300,BOX-01,1,Penerima Demo 646,Jl. Simulasi Blok 11 No. 646,Ekspres
+LOAD01,LOAD-0647,Surabaya,1350,BOX-01,1,Penerima Demo 647,Jl. Simulasi Blok 12 No. 647,Hemat
+LOAD01,LOAD-0648,Bekasi,200,BOX-01,1,Penerima Demo 648,Jl. Simulasi Blok 1 No. 648,Reguler
+LOAD01,LOAD-0649,Bandung,250,BOX-01,1,Penerima Demo 649,Jl. Simulasi Blok 2 No. 649,Ekspres
+LOAD01,LOAD-0650,Bogor,300,BOX-01,1,Penerima Demo 650,Jl. Simulasi Blok 3 No. 650,Hemat
+LOAD01,LOAD-0651,Jakarta Selatan,350,BOX-01,1,Penerima Demo 651,Jl. Simulasi Blok 4 No. 651,Reguler
+LOAD01,LOAD-0652,Solo,400,BOX-01,1,Penerima Demo 652,Jl. Simulasi Blok 5 No. 652,Ekspres
+LOAD01,LOAD-0653,Medan,450,BOX-01,1,Penerima Demo 653,Jl. Simulasi Blok 6 No. 653,Hemat
+LOAD01,LOAD-0654,Semarang,500,BOX-01,1,Penerima Demo 654,Jl. Simulasi Blok 7 No. 654,Reguler
+LOAD01,LOAD-0655,Surabaya,550,BOX-01,1,Penerima Demo 655,Jl. Simulasi Blok 8 No. 655,Ekspres
+LOAD01,LOAD-0656,Bekasi,600,BOX-01,1,Penerima Demo 656,Jl. Simulasi Blok 9 No. 656,Hemat
+LOAD01,LOAD-0657,Bandung,650,BOX-01,1,Penerima Demo 657,Jl. Simulasi Blok 10 No. 657,Reguler
+LOAD01,LOAD-0658,Bogor,700,BOX-01,1,Penerima Demo 658,Jl. Simulasi Blok 11 No. 658,Ekspres
+LOAD01,LOAD-0659,Jakarta Selatan,750,BOX-01,1,Penerima Demo 659,Jl. Simulasi Blok 12 No. 659,Hemat
+LOAD01,LOAD-0660,Solo,800,BOX-01,1,Penerima Demo 660,Jl. Simulasi Blok 1 No. 660,Reguler
+LOAD01,LOAD-0661,Medan,850,BOX-01,1,Penerima Demo 661,Jl. Simulasi Blok 2 No. 661,Ekspres
+LOAD01,LOAD-0662,Semarang,900,BOX-01,1,Penerima Demo 662,Jl. Simulasi Blok 3 No. 662,Hemat
+LOAD01,LOAD-0663,Surabaya,950,BOX-01,1,Penerima Demo 663,Jl. Simulasi Blok 4 No. 663,Reguler
+LOAD01,LOAD-0664,Bekasi,1000,BOX-01,1,Penerima Demo 664,Jl. Simulasi Blok 5 No. 664,Ekspres
+LOAD01,LOAD-0665,Bandung,1050,BOX-01,1,Penerima Demo 665,Jl. Simulasi Blok 6 No. 665,Hemat
+LOAD01,LOAD-0666,Bogor,1100,BOX-01,1,Penerima Demo 666,Jl. Simulasi Blok 7 No. 666,Reguler
+LOAD01,LOAD-0667,Jakarta Selatan,1150,BOX-01,1,Penerima Demo 667,Jl. Simulasi Blok 8 No. 667,Ekspres
+LOAD01,LOAD-0668,Solo,1200,BOX-01,1,Penerima Demo 668,Jl. Simulasi Blok 9 No. 668,Hemat
+LOAD01,LOAD-0669,Medan,1250,BOX-01,1,Penerima Demo 669,Jl. Simulasi Blok 10 No. 669,Reguler
+LOAD01,LOAD-0670,Semarang,1300,BOX-01,1,Penerima Demo 670,Jl. Simulasi Blok 11 No. 670,Ekspres
+LOAD01,LOAD-0671,Surabaya,1350,BOX-01,1,Penerima Demo 671,Jl. Simulasi Blok 12 No. 671,Hemat
+LOAD01,LOAD-0672,Bekasi,200,BOX-01,1,Penerima Demo 672,Jl. Simulasi Blok 1 No. 672,Reguler
+LOAD01,LOAD-0673,Bandung,250,BOX-01,1,Penerima Demo 673,Jl. Simulasi Blok 2 No. 673,Ekspres
+LOAD01,LOAD-0674,Bogor,300,BOX-01,1,Penerima Demo 674,Jl. Simulasi Blok 3 No. 674,Hemat
+LOAD01,LOAD-0675,Jakarta Selatan,350,BOX-01,1,Penerima Demo 675,Jl. Simulasi Blok 4 No. 675,Reguler
+LOAD01,LOAD-0676,Solo,400,BOX-01,1,Penerima Demo 676,Jl. Simulasi Blok 5 No. 676,Ekspres
+LOAD01,LOAD-0677,Medan,450,BOX-01,1,Penerima Demo 677,Jl. Simulasi Blok 6 No. 677,Hemat
+LOAD01,LOAD-0678,Semarang,500,BOX-01,1,Penerima Demo 678,Jl. Simulasi Blok 7 No. 678,Reguler
+LOAD01,LOAD-0679,Surabaya,550,BOX-01,1,Penerima Demo 679,Jl. Simulasi Blok 8 No. 679,Ekspres
+LOAD01,LOAD-0680,Bekasi,600,BOX-01,1,Penerima Demo 680,Jl. Simulasi Blok 9 No. 680,Hemat
+LOAD01,LOAD-0681,Bandung,650,BOX-01,1,Penerima Demo 681,Jl. Simulasi Blok 10 No. 681,Reguler
+LOAD01,LOAD-0682,Bogor,700,BOX-01,1,Penerima Demo 682,Jl. Simulasi Blok 11 No. 682,Ekspres
+LOAD01,LOAD-0683,Jakarta Selatan,750,BOX-01,1,Penerima Demo 683,Jl. Simulasi Blok 12 No. 683,Hemat
+LOAD01,LOAD-0684,Solo,800,BOX-01,1,Penerima Demo 684,Jl. Simulasi Blok 1 No. 684,Reguler
+LOAD01,LOAD-0685,Medan,850,BOX-01,1,Penerima Demo 685,Jl. Simulasi Blok 2 No. 685,Ekspres
+LOAD01,LOAD-0686,Semarang,900,BOX-01,1,Penerima Demo 686,Jl. Simulasi Blok 3 No. 686,Hemat
+LOAD01,LOAD-0687,Surabaya,950,BOX-01,1,Penerima Demo 687,Jl. Simulasi Blok 4 No. 687,Reguler
+LOAD01,LOAD-0688,Bekasi,1000,BOX-01,1,Penerima Demo 688,Jl. Simulasi Blok 5 No. 688,Ekspres
+LOAD01,LOAD-0689,Bandung,1050,BOX-01,1,Penerima Demo 689,Jl. Simulasi Blok 6 No. 689,Hemat
+LOAD01,LOAD-0690,Bogor,1100,BOX-01,1,Penerima Demo 690,Jl. Simulasi Blok 7 No. 690,Reguler
+LOAD01,LOAD-0691,Jakarta Selatan,1150,BOX-01,1,Penerima Demo 691,Jl. Simulasi Blok 8 No. 691,Ekspres
+LOAD01,LOAD-0692,Solo,1200,BOX-01,1,Penerima Demo 692,Jl. Simulasi Blok 9 No. 692,Hemat
+LOAD01,LOAD-0693,Medan,1250,BOX-01,1,Penerima Demo 693,Jl. Simulasi Blok 10 No. 693,Reguler
+LOAD01,LOAD-0694,Semarang,1300,BOX-01,1,Penerima Demo 694,Jl. Simulasi Blok 11 No. 694,Ekspres
+LOAD01,LOAD-0695,Surabaya,1350,BOX-01,1,Penerima Demo 695,Jl. Simulasi Blok 12 No. 695,Hemat
+LOAD01,LOAD-0696,Bekasi,200,BOX-01,1,Penerima Demo 696,Jl. Simulasi Blok 1 No. 696,Reguler
+LOAD01,LOAD-0697,Bandung,250,BOX-01,1,Penerima Demo 697,Jl. Simulasi Blok 2 No. 697,Ekspres
+LOAD01,LOAD-0698,Bogor,300,BOX-01,1,Penerima Demo 698,Jl. Simulasi Blok 3 No. 698,Hemat
+LOAD01,LOAD-0699,Jakarta Selatan,350,BOX-01,1,Penerima Demo 699,Jl. Simulasi Blok 4 No. 699,Reguler
+LOAD01,LOAD-0700,Solo,400,BOX-01,1,Penerima Demo 700,Jl. Simulasi Blok 5 No. 700,Ekspres
+LOAD01,LOAD-0701,Medan,450,BOX-01,1,Penerima Demo 701,Jl. Simulasi Blok 6 No. 701,Hemat
+LOAD01,LOAD-0702,Semarang,500,BOX-01,1,Penerima Demo 702,Jl. Simulasi Blok 7 No. 702,Reguler
+LOAD01,LOAD-0703,Surabaya,550,BOX-01,1,Penerima Demo 703,Jl. Simulasi Blok 8 No. 703,Ekspres
+LOAD01,LOAD-0704,Bekasi,600,BOX-01,1,Penerima Demo 704,Jl. Simulasi Blok 9 No. 704,Hemat
+LOAD01,LOAD-0705,Bandung,650,BOX-01,1,Penerima Demo 705,Jl. Simulasi Blok 10 No. 705,Reguler
+LOAD01,LOAD-0706,Bogor,700,BOX-01,1,Penerima Demo 706,Jl. Simulasi Blok 11 No. 706,Ekspres
+LOAD01,LOAD-0707,Jakarta Selatan,750,BOX-01,1,Penerima Demo 707,Jl. Simulasi Blok 12 No. 707,Hemat
+LOAD01,LOAD-0708,Solo,800,BOX-01,1,Penerima Demo 708,Jl. Simulasi Blok 1 No. 708,Reguler
+LOAD01,LOAD-0709,Medan,850,BOX-01,1,Penerima Demo 709,Jl. Simulasi Blok 2 No. 709,Ekspres
+LOAD01,LOAD-0710,Semarang,900,BOX-01,1,Penerima Demo 710,Jl. Simulasi Blok 3 No. 710,Hemat
+LOAD01,LOAD-0711,Surabaya,950,BOX-01,1,Penerima Demo 711,Jl. Simulasi Blok 4 No. 711,Reguler
+LOAD01,LOAD-0712,Bekasi,1000,BOX-01,1,Penerima Demo 712,Jl. Simulasi Blok 5 No. 712,Ekspres
+LOAD01,LOAD-0713,Bandung,1050,BOX-01,1,Penerima Demo 713,Jl. Simulasi Blok 6 No. 713,Hemat
+LOAD01,LOAD-0714,Bogor,1100,BOX-01,1,Penerima Demo 714,Jl. Simulasi Blok 7 No. 714,Reguler
+LOAD01,LOAD-0715,Jakarta Selatan,1150,BOX-01,1,Penerima Demo 715,Jl. Simulasi Blok 8 No. 715,Ekspres
+LOAD01,LOAD-0716,Solo,1200,BOX-01,1,Penerima Demo 716,Jl. Simulasi Blok 9 No. 716,Hemat
+LOAD01,LOAD-0717,Medan,1250,BOX-01,1,Penerima Demo 717,Jl. Simulasi Blok 10 No. 717,Reguler
+LOAD01,LOAD-0718,Semarang,1300,BOX-01,1,Penerima Demo 718,Jl. Simulasi Blok 11 No. 718,Ekspres
+LOAD01,LOAD-0719,Surabaya,1350,BOX-01,1,Penerima Demo 719,Jl. Simulasi Blok 12 No. 719,Hemat
+LOAD01,LOAD-0720,Bekasi,200,BOX-01,1,Penerima Demo 720,Jl. Simulasi Blok 1 No. 720,Reguler
+LOAD01,LOAD-0721,Bandung,250,BOX-01,1,Penerima Demo 721,Jl. Simulasi Blok 2 No. 721,Ekspres
+LOAD01,LOAD-0722,Bogor,300,BOX-01,1,Penerima Demo 722,Jl. Simulasi Blok 3 No. 722,Hemat
+LOAD01,LOAD-0723,Jakarta Selatan,350,BOX-01,1,Penerima Demo 723,Jl. Simulasi Blok 4 No. 723,Reguler
+LOAD01,LOAD-0724,Solo,400,BOX-01,1,Penerima Demo 724,Jl. Simulasi Blok 5 No. 724,Ekspres
+LOAD01,LOAD-0725,Medan,450,BOX-01,1,Penerima Demo 725,Jl. Simulasi Blok 6 No. 725,Hemat
+LOAD01,LOAD-0726,Semarang,500,BOX-01,1,Penerima Demo 726,Jl. Simulasi Blok 7 No. 726,Reguler
+LOAD01,LOAD-0727,Surabaya,550,BOX-01,1,Penerima Demo 727,Jl. Simulasi Blok 8 No. 727,Ekspres
+LOAD01,LOAD-0728,Bekasi,600,BOX-01,1,Penerima Demo 728,Jl. Simulasi Blok 9 No. 728,Hemat
+LOAD01,LOAD-0729,Bandung,650,BOX-01,1,Penerima Demo 729,Jl. Simulasi Blok 10 No. 729,Reguler
+LOAD01,LOAD-0730,Bogor,700,BOX-01,1,Penerima Demo 730,Jl. Simulasi Blok 11 No. 730,Ekspres
+LOAD01,LOAD-0731,Jakarta Selatan,750,BOX-01,1,Penerima Demo 731,Jl. Simulasi Blok 12 No. 731,Hemat
+LOAD01,LOAD-0732,Solo,800,BOX-01,1,Penerima Demo 732,Jl. Simulasi Blok 1 No. 732,Reguler
+LOAD01,LOAD-0733,Medan,850,BOX-01,1,Penerima Demo 733,Jl. Simulasi Blok 2 No. 733,Ekspres
+LOAD01,LOAD-0734,Semarang,900,BOX-01,1,Penerima Demo 734,Jl. Simulasi Blok 3 No. 734,Hemat
+LOAD01,LOAD-0735,Surabaya,950,BOX-01,1,Penerima Demo 735,Jl. Simulasi Blok 4 No. 735,Reguler
+LOAD01,LOAD-0736,Bekasi,1000,BOX-01,1,Penerima Demo 736,Jl. Simulasi Blok 5 No. 736,Ekspres
+LOAD01,LOAD-0737,Bandung,1050,BOX-01,1,Penerima Demo 737,Jl. Simulasi Blok 6 No. 737,Hemat
+LOAD01,LOAD-0738,Bogor,1100,BOX-01,1,Penerima Demo 738,Jl. Simulasi Blok 7 No. 738,Reguler
+LOAD01,LOAD-0739,Jakarta Selatan,1150,BOX-01,1,Penerima Demo 739,Jl. Simulasi Blok 8 No. 739,Ekspres
+LOAD01,LOAD-0740,Solo,1200,BOX-01,1,Penerima Demo 740,Jl. Simulasi Blok 9 No. 740,Hemat
+LOAD01,LOAD-0741,Medan,1250,BOX-01,1,Penerima Demo 741,Jl. Simulasi Blok 10 No. 741,Reguler
+LOAD01,LOAD-0742,Semarang,1300,BOX-01,1,Penerima Demo 742,Jl. Simulasi Blok 11 No. 742,Ekspres
+LOAD01,LOAD-0743,Surabaya,1350,BOX-01,1,Penerima Demo 743,Jl. Simulasi Blok 12 No. 743,Hemat
+LOAD01,LOAD-0744,Bekasi,200,BOX-01,1,Penerima Demo 744,Jl. Simulasi Blok 1 No. 744,Reguler
+LOAD01,LOAD-0745,Bandung,250,BOX-01,1,Penerima Demo 745,Jl. Simulasi Blok 2 No. 745,Ekspres
+LOAD01,LOAD-0746,Bogor,300,BOX-01,1,Penerima Demo 746,Jl. Simulasi Blok 3 No. 746,Hemat
+LOAD01,LOAD-0747,Jakarta Selatan,350,BOX-01,1,Penerima Demo 747,Jl. Simulasi Blok 4 No. 747,Reguler
+LOAD01,LOAD-0748,Solo,400,BOX-01,1,Penerima Demo 748,Jl. Simulasi Blok 5 No. 748,Ekspres
+LOAD01,LOAD-0749,Medan,450,BOX-01,1,Penerima Demo 749,Jl. Simulasi Blok 6 No. 749,Hemat
+LOAD01,LOAD-0750,Semarang,500,BOX-01,1,Penerima Demo 750,Jl. Simulasi Blok 7 No. 750,Reguler
+LOAD01,LOAD-0751,Surabaya,550,BOX-01,1,Penerima Demo 751,Jl. Simulasi Blok 8 No. 751,Ekspres
+LOAD01,LOAD-0752,Bekasi,600,BOX-01,1,Penerima Demo 752,Jl. Simulasi Blok 9 No. 752,Hemat
+LOAD01,LOAD-0753,Bandung,650,BOX-01,1,Penerima Demo 753,Jl. Simulasi Blok 10 No. 753,Reguler
+LOAD01,LOAD-0754,Bogor,700,BOX-01,1,Penerima Demo 754,Jl. Simulasi Blok 11 No. 754,Ekspres
+LOAD01,LOAD-0755,Jakarta Selatan,750,BOX-01,1,Penerima Demo 755,Jl. Simulasi Blok 12 No. 755,Hemat
+LOAD01,LOAD-0756,Solo,800,BOX-01,1,Penerima Demo 756,Jl. Simulasi Blok 1 No. 756,Reguler
+LOAD01,LOAD-0757,Medan,850,BOX-01,1,Penerima Demo 757,Jl. Simulasi Blok 2 No. 757,Ekspres
+LOAD01,LOAD-0758,Semarang,900,BOX-01,1,Penerima Demo 758,Jl. Simulasi Blok 3 No. 758,Hemat
+LOAD01,LOAD-0759,Surabaya,950,BOX-01,1,Penerima Demo 759,Jl. Simulasi Blok 4 No. 759,Reguler
+LOAD01,LOAD-0760,Bekasi,1000,BOX-01,1,Penerima Demo 760,Jl. Simulasi Blok 5 No. 760,Ekspres
+LOAD01,LOAD-0761,Bandung,1050,BOX-01,1,Penerima Demo 761,Jl. Simulasi Blok 6 No. 761,Hemat
+LOAD01,LOAD-0762,Bogor,1100,BOX-01,1,Penerima Demo 762,Jl. Simulasi Blok 7 No. 762,Reguler
+LOAD01,LOAD-0763,Jakarta Selatan,1150,BOX-01,1,Penerima Demo 763,Jl. Simulasi Blok 8 No. 763,Ekspres
+LOAD01,LOAD-0764,Solo,1200,BOX-01,1,Penerima Demo 764,Jl. Simulasi Blok 9 No. 764,Hemat
+LOAD01,LOAD-0765,Medan,1250,BOX-01,1,Penerima Demo 765,Jl. Simulasi Blok 10 No. 765,Reguler
+LOAD01,LOAD-0766,Semarang,1300,BOX-01,1,Penerima Demo 766,Jl. Simulasi Blok 11 No. 766,Ekspres
+LOAD01,LOAD-0767,Surabaya,1350,BOX-01,1,Penerima Demo 767,Jl. Simulasi Blok 12 No. 767,Hemat
+LOAD01,LOAD-0768,Bekasi,200,BOX-01,1,Penerima Demo 768,Jl. Simulasi Blok 1 No. 768,Reguler
+LOAD01,LOAD-0769,Bandung,250,BOX-01,1,Penerima Demo 769,Jl. Simulasi Blok 2 No. 769,Ekspres
+LOAD01,LOAD-0770,Bogor,300,BOX-01,1,Penerima Demo 770,Jl. Simulasi Blok 3 No. 770,Hemat
+LOAD01,LOAD-0771,Jakarta Selatan,350,BOX-01,1,Penerima Demo 771,Jl. Simulasi Blok 4 No. 771,Reguler
+LOAD01,LOAD-0772,Solo,400,BOX-01,1,Penerima Demo 772,Jl. Simulasi Blok 5 No. 772,Ekspres
+LOAD01,LOAD-0773,Medan,450,BOX-01,1,Penerima Demo 773,Jl. Simulasi Blok 6 No. 773,Hemat
+LOAD01,LOAD-0774,Semarang,500,BOX-01,1,Penerima Demo 774,Jl. Simulasi Blok 7 No. 774,Reguler
+LOAD01,LOAD-0775,Surabaya,550,BOX-01,1,Penerima Demo 775,Jl. Simulasi Blok 8 No. 775,Ekspres
+LOAD01,LOAD-0776,Bekasi,600,BOX-01,1,Penerima Demo 776,Jl. Simulasi Blok 9 No. 776,Hemat
+LOAD01,LOAD-0777,Bandung,650,BOX-01,1,Penerima Demo 777,Jl. Simulasi Blok 10 No. 777,Reguler
+LOAD01,LOAD-0778,Bogor,700,BOX-01,1,Penerima Demo 778,Jl. Simulasi Blok 11 No. 778,Ekspres
+LOAD01,LOAD-0779,Jakarta Selatan,750,BOX-01,1,Penerima Demo 779,Jl. Simulasi Blok 12 No. 779,Hemat
+LOAD01,LOAD-0780,Solo,800,BOX-01,1,Penerima Demo 780,Jl. Simulasi Blok 1 No. 780,Reguler
+LOAD01,LOAD-0781,Medan,850,BOX-01,1,Penerima Demo 781,Jl. Simulasi Blok 2 No. 781,Ekspres
+LOAD01,LOAD-0782,Semarang,900,BOX-01,1,Penerima Demo 782,Jl. Simulasi Blok 3 No. 782,Hemat
+LOAD01,LOAD-0783,Surabaya,950,BOX-01,1,Penerima Demo 783,Jl. Simulasi Blok 4 No. 783,Reguler
+LOAD01,LOAD-0784,Bekasi,1000,BOX-01,1,Penerima Demo 784,Jl. Simulasi Blok 5 No. 784,Ekspres
+LOAD01,LOAD-0785,Bandung,1050,BOX-01,1,Penerima Demo 785,Jl. Simulasi Blok 6 No. 785,Hemat
+LOAD01,LOAD-0786,Bogor,1100,BOX-01,1,Penerima Demo 786,Jl. Simulasi Blok 7 No. 786,Reguler
+LOAD01,LOAD-0787,Jakarta Selatan,1150,BOX-01,1,Penerima Demo 787,Jl. Simulasi Blok 8 No. 787,Ekspres
+LOAD01,LOAD-0788,Solo,1200,BOX-01,1,Penerima Demo 788,Jl. Simulasi Blok 9 No. 788,Hemat
+LOAD01,LOAD-0789,Medan,1250,BOX-01,1,Penerima Demo 789,Jl. Simulasi Blok 10 No. 789,Reguler
+LOAD01,LOAD-0790,Semarang,1300,BOX-01,1,Penerima Demo 790,Jl. Simulasi Blok 11 No. 790,Ekspres
+LOAD01,LOAD-0791,Surabaya,1350,BOX-01,1,Penerima Demo 791,Jl. Simulasi Blok 12 No. 791,Hemat
+LOAD01,LOAD-0792,Bekasi,200,BOX-01,1,Penerima Demo 792,Jl. Simulasi Blok 1 No. 792,Reguler
+LOAD01,LOAD-0793,Bandung,250,BOX-01,1,Penerima Demo 793,Jl. Simulasi Blok 2 No. 793,Ekspres
+LOAD01,LOAD-0794,Bogor,300,BOX-01,1,Penerima Demo 794,Jl. Simulasi Blok 3 No. 794,Hemat
+LOAD01,LOAD-0795,Jakarta Selatan,350,BOX-01,1,Penerima Demo 795,Jl. Simulasi Blok 4 No. 795,Reguler
+LOAD01,LOAD-0796,Solo,400,BOX-01,1,Penerima Demo 796,Jl. Simulasi Blok 5 No. 796,Ekspres
+LOAD01,LOAD-0797,Medan,450,BOX-01,1,Penerima Demo 797,Jl. Simulasi Blok 6 No. 797,Hemat
+LOAD01,LOAD-0798,Semarang,500,BOX-01,1,Penerima Demo 798,Jl. Simulasi Blok 7 No. 798,Reguler
+LOAD01,LOAD-0799,Surabaya,550,BOX-01,1,Penerima Demo 799,Jl. Simulasi Blok 8 No. 799,Ekspres
+LOAD01,LOAD-0800,Bekasi,600,BOX-01,1,Penerima Demo 800,Jl. Simulasi Blok 9 No. 800,Hemat
+LOAD01,LOAD-0801,Bandung,650,BOX-01,1,Penerima Demo 801,Jl. Simulasi Blok 10 No. 801,Reguler
+LOAD01,LOAD-0802,Bogor,700,BOX-01,1,Penerima Demo 802,Jl. Simulasi Blok 11 No. 802,Ekspres
+LOAD01,LOAD-0803,Jakarta Selatan,750,BOX-01,1,Penerima Demo 803,Jl. Simulasi Blok 12 No. 803,Hemat
+LOAD01,LOAD-0804,Solo,800,BOX-01,1,Penerima Demo 804,Jl. Simulasi Blok 1 No. 804,Reguler
+LOAD01,LOAD-0805,Medan,850,BOX-01,1,Penerima Demo 805,Jl. Simulasi Blok 2 No. 805,Ekspres
+LOAD01,LOAD-0806,Semarang,900,BOX-01,1,Penerima Demo 806,Jl. Simulasi Blok 3 No. 806,Hemat
+LOAD01,LOAD-0807,Surabaya,950,BOX-01,1,Penerima Demo 807,Jl. Simulasi Blok 4 No. 807,Reguler
+LOAD01,LOAD-0808,Bekasi,1000,BOX-01,1,Penerima Demo 808,Jl. Simulasi Blok 5 No. 808,Ekspres
+LOAD01,LOAD-0809,Bandung,1050,BOX-01,1,Penerima Demo 809,Jl. Simulasi Blok 6 No. 809,Hemat
+LOAD01,LOAD-0810,Bogor,1100,BOX-01,1,Penerima Demo 810,Jl. Simulasi Blok 7 No. 810,Reguler
+LOAD01,LOAD-0811,Jakarta Selatan,1150,BOX-01,1,Penerima Demo 811,Jl. Simulasi Blok 8 No. 811,Ekspres
+LOAD01,LOAD-0812,Solo,1200,BOX-01,1,Penerima Demo 812,Jl. Simulasi Blok 9 No. 812,Hemat
+LOAD01,LOAD-0813,Medan,1250,BOX-01,1,Penerima Demo 813,Jl. Simulasi Blok 10 No. 813,Reguler
+LOAD01,LOAD-0814,Semarang,1300,BOX-01,1,Penerima Demo 814,Jl. Simulasi Blok 11 No. 814,Ekspres
+LOAD01,LOAD-0815,Surabaya,1350,BOX-01,1,Penerima Demo 815,Jl. Simulasi Blok 12 No. 815,Hemat
+LOAD01,LOAD-0816,Bekasi,200,BOX-01,1,Penerima Demo 816,Jl. Simulasi Blok 1 No. 816,Reguler
+LOAD01,LOAD-0817,Bandung,250,BOX-01,1,Penerima Demo 817,Jl. Simulasi Blok 2 No. 817,Ekspres
+LOAD01,LOAD-0818,Bogor,300,BOX-01,1,Penerima Demo 818,Jl. Simulasi Blok 3 No. 818,Hemat
+LOAD01,LOAD-0819,Jakarta Selatan,350,BOX-01,1,Penerima Demo 819,Jl. Simulasi Blok 4 No. 819,Reguler
+LOAD01,LOAD-0820,Solo,400,BOX-01,1,Penerima Demo 820,Jl. Simulasi Blok 5 No. 820,Ekspres
+LOAD01,LOAD-0821,Medan,450,BOX-01,1,Penerima Demo 821,Jl. Simulasi Blok 6 No. 821,Hemat
+LOAD01,LOAD-0822,Semarang,500,BOX-01,1,Penerima Demo 822,Jl. Simulasi Blok 7 No. 822,Reguler
+LOAD01,LOAD-0823,Surabaya,550,BOX-01,1,Penerima Demo 823,Jl. Simulasi Blok 8 No. 823,Ekspres
+LOAD01,LOAD-0824,Bekasi,600,BOX-01,1,Penerima Demo 824,Jl. Simulasi Blok 9 No. 824,Hemat
+LOAD01,LOAD-0825,Bandung,650,BOX-01,1,Penerima Demo 825,Jl. Simulasi Blok 10 No. 825,Reguler
+LOAD01,LOAD-0826,Bogor,700,BOX-01,1,Penerima Demo 826,Jl. Simulasi Blok 11 No. 826,Ekspres
+LOAD01,LOAD-0827,Jakarta Selatan,750,BOX-01,1,Penerima Demo 827,Jl. Simulasi Blok 12 No. 827,Hemat
+LOAD01,LOAD-0828,Solo,800,BOX-01,1,Penerima Demo 828,Jl. Simulasi Blok 1 No. 828,Reguler
+LOAD01,LOAD-0829,Medan,850,BOX-01,1,Penerima Demo 829,Jl. Simulasi Blok 2 No. 829,Ekspres
+LOAD01,LOAD-0830,Semarang,900,BOX-01,1,Penerima Demo 830,Jl. Simulasi Blok 3 No. 830,Hemat
+LOAD01,LOAD-0831,Surabaya,950,BOX-01,1,Penerima Demo 831,Jl. Simulasi Blok 4 No. 831,Reguler
+LOAD01,LOAD-0832,Bekasi,1000,BOX-01,1,Penerima Demo 832,Jl. Simulasi Blok 5 No. 832,Ekspres
+LOAD01,LOAD-0833,Bandung,1050,BOX-01,1,Penerima Demo 833,Jl. Simulasi Blok 6 No. 833,Hemat
+LOAD01,LOAD-0834,Bogor,1100,BOX-01,1,Penerima Demo 834,Jl. Simulasi Blok 7 No. 834,Reguler
+LOAD01,LOAD-0835,Jakarta Selatan,1150,BOX-01,1,Penerima Demo 835,Jl. Simulasi Blok 8 No. 835,Ekspres
+LOAD01,LOAD-0836,Solo,1200,BOX-01,1,Penerima Demo 836,Jl. Simulasi Blok 9 No. 836,Hemat
+LOAD01,LOAD-0837,Medan,1250,BOX-01,1,Penerima Demo 837,Jl. Simulasi Blok 10 No. 837,Reguler
+LOAD01,LOAD-0838,Semarang,1300,BOX-01,1,Penerima Demo 838,Jl. Simulasi Blok 11 No. 838,Ekspres
+LOAD01,LOAD-0839,Surabaya,1350,BOX-01,1,Penerima Demo 839,Jl. Simulasi Blok 12 No. 839,Hemat
+LOAD01,LOAD-0840,Bekasi,200,BOX-01,1,Penerima Demo 840,Jl. Simulasi Blok 1 No. 840,Reguler
+LOAD01,LOAD-0841,Bandung,250,BOX-01,1,Penerima Demo 841,Jl. Simulasi Blok 2 No. 841,Ekspres
+LOAD01,LOAD-0842,Bogor,300,BOX-01,1,Penerima Demo 842,Jl. Simulasi Blok 3 No. 842,Hemat
+LOAD01,LOAD-0843,Jakarta Selatan,350,BOX-01,1,Penerima Demo 843,Jl. Simulasi Blok 4 No. 843,Reguler
+LOAD01,LOAD-0844,Solo,400,BOX-01,1,Penerima Demo 844,Jl. Simulasi Blok 5 No. 844,Ekspres
+LOAD01,LOAD-0845,Medan,450,BOX-01,1,Penerima Demo 845,Jl. Simulasi Blok 6 No. 845,Hemat
+LOAD01,LOAD-0846,Semarang,500,BOX-01,1,Penerima Demo 846,Jl. Simulasi Blok 7 No. 846,Reguler
+LOAD01,LOAD-0847,Surabaya,550,BOX-01,1,Penerima Demo 847,Jl. Simulasi Blok 8 No. 847,Ekspres
+LOAD01,LOAD-0848,Bekasi,600,BOX-01,1,Penerima Demo 848,Jl. Simulasi Blok 9 No. 848,Hemat
+LOAD01,LOAD-0849,Bandung,650,BOX-01,1,Penerima Demo 849,Jl. Simulasi Blok 10 No. 849,Reguler
+LOAD01,LOAD-0850,Bogor,700,BOX-01,1,Penerima Demo 850,Jl. Simulasi Blok 11 No. 850,Ekspres
+LOAD01,LOAD-0851,Jakarta Selatan,750,BOX-01,1,Penerima Demo 851,Jl. Simulasi Blok 12 No. 851,Hemat
+LOAD01,LOAD-0852,Solo,800,BOX-01,1,Penerima Demo 852,Jl. Simulasi Blok 1 No. 852,Reguler
+LOAD01,LOAD-0853,Medan,850,BOX-01,1,Penerima Demo 853,Jl. Simulasi Blok 2 No. 853,Ekspres
+LOAD01,LOAD-0854,Semarang,900,BOX-01,1,Penerima Demo 854,Jl. Simulasi Blok 3 No. 854,Hemat
+LOAD01,LOAD-0855,Surabaya,950,BOX-01,1,Penerima Demo 855,Jl. Simulasi Blok 4 No. 855,Reguler
+LOAD01,LOAD-0856,Bekasi,1000,BOX-01,1,Penerima Demo 856,Jl. Simulasi Blok 5 No. 856,Ekspres
+LOAD01,LOAD-0857,Bandung,1050,BOX-01,1,Penerima Demo 857,Jl. Simulasi Blok 6 No. 857,Hemat
+LOAD01,LOAD-0858,Bogor,1100,BOX-01,1,Penerima Demo 858,Jl. Simulasi Blok 7 No. 858,Reguler
+LOAD01,LOAD-0859,Jakarta Selatan,1150,BOX-01,1,Penerima Demo 859,Jl. Simulasi Blok 8 No. 859,Ekspres
+LOAD01,LOAD-0860,Solo,1200,BOX-01,1,Penerima Demo 860,Jl. Simulasi Blok 9 No. 860,Hemat
+LOAD01,LOAD-0861,Medan,1250,BOX-01,1,Penerima Demo 861,Jl. Simulasi Blok 10 No. 861,Reguler
+LOAD01,LOAD-0862,Semarang,1300,BOX-01,1,Penerima Demo 862,Jl. Simulasi Blok 11 No. 862,Ekspres
+LOAD01,LOAD-0863,Surabaya,1350,BOX-01,1,Penerima Demo 863,Jl. Simulasi Blok 12 No. 863,Hemat
+LOAD01,LOAD-0864,Bekasi,200,BOX-01,1,Penerima Demo 864,Jl. Simulasi Blok 1 No. 864,Reguler
+LOAD01,LOAD-0865,Bandung,250,BOX-01,1,Penerima Demo 865,Jl. Simulasi Blok 2 No. 865,Ekspres
+LOAD01,LOAD-0866,Bogor,300,BOX-01,1,Penerima Demo 866,Jl. Simulasi Blok 3 No. 866,Hemat
+LOAD01,LOAD-0867,Jakarta Selatan,350,BOX-01,1,Penerima Demo 867,Jl. Simulasi Blok 4 No. 867,Reguler
+LOAD01,LOAD-0868,Solo,400,BOX-01,1,Penerima Demo 868,Jl. Simulasi Blok 5 No. 868,Ekspres
+LOAD01,LOAD-0869,Medan,450,BOX-01,1,Penerima Demo 869,Jl. Simulasi Blok 6 No. 869,Hemat
+LOAD01,LOAD-0870,Semarang,500,BOX-01,1,Penerima Demo 870,Jl. Simulasi Blok 7 No. 870,Reguler
+LOAD01,LOAD-0871,Surabaya,550,BOX-01,1,Penerima Demo 871,Jl. Simulasi Blok 8 No. 871,Ekspres
+LOAD01,LOAD-0872,Bekasi,600,BOX-01,1,Penerima Demo 872,Jl. Simulasi Blok 9 No. 872,Hemat
+LOAD01,LOAD-0873,Bandung,650,BOX-01,1,Penerima Demo 873,Jl. Simulasi Blok 10 No. 873,Reguler
+LOAD01,LOAD-0874,Bogor,700,BOX-01,1,Penerima Demo 874,Jl. Simulasi Blok 11 No. 874,Ekspres
+LOAD01,LOAD-0875,Jakarta Selatan,750,BOX-01,1,Penerima Demo 875,Jl. Simulasi Blok 12 No. 875,Hemat
+LOAD01,LOAD-0876,Solo,800,BOX-01,1,Penerima Demo 876,Jl. Simulasi Blok 1 No. 876,Reguler
+LOAD01,LOAD-0877,Medan,850,BOX-01,1,Penerima Demo 877,Jl. Simulasi Blok 2 No. 877,Ekspres
+LOAD01,LOAD-0878,Semarang,900,BOX-01,1,Penerima Demo 878,Jl. Simulasi Blok 3 No. 878,Hemat
+LOAD01,LOAD-0879,Surabaya,950,BOX-01,1,Penerima Demo 879,Jl. Simulasi Blok 4 No. 879,Reguler
+LOAD01,LOAD-0880,Bekasi,1000,BOX-01,1,Penerima Demo 880,Jl. Simulasi Blok 5 No. 880,Ekspres
+LOAD01,LOAD-0881,Bandung,1050,BOX-01,1,Penerima Demo 881,Jl. Simulasi Blok 6 No. 881,Hemat
+LOAD01,LOAD-0882,Bogor,1100,BOX-01,1,Penerima Demo 882,Jl. Simulasi Blok 7 No. 882,Reguler
+LOAD01,LOAD-0883,Jakarta Selatan,1150,BOX-01,1,Penerima Demo 883,Jl. Simulasi Blok 8 No. 883,Ekspres
+LOAD01,LOAD-0884,Solo,1200,BOX-01,1,Penerima Demo 884,Jl. Simulasi Blok 9 No. 884,Hemat
+LOAD01,LOAD-0885,Medan,1250,BOX-01,1,Penerima Demo 885,Jl. Simulasi Blok 10 No. 885,Reguler
+LOAD01,LOAD-0886,Semarang,1300,BOX-01,1,Penerima Demo 886,Jl. Simulasi Blok 11 No. 886,Ekspres
+LOAD01,LOAD-0887,Surabaya,1350,BOX-01,1,Penerima Demo 887,Jl. Simulasi Blok 12 No. 887,Hemat
+LOAD01,LOAD-0888,Bekasi,200,BOX-01,1,Penerima Demo 888,Jl. Simulasi Blok 1 No. 888,Reguler
+LOAD01,LOAD-0889,Bandung,250,BOX-01,1,Penerima Demo 889,Jl. Simulasi Blok 2 No. 889,Ekspres
+LOAD01,LOAD-0890,Bogor,300,BOX-01,1,Penerima Demo 890,Jl. Simulasi Blok 3 No. 890,Hemat
+LOAD01,LOAD-0891,Jakarta Selatan,350,BOX-01,1,Penerima Demo 891,Jl. Simulasi Blok 4 No. 891,Reguler
+LOAD01,LOAD-0892,Solo,400,BOX-01,1,Penerima Demo 892,Jl. Simulasi Blok 5 No. 892,Ekspres
+LOAD01,LOAD-0893,Medan,450,BOX-01,1,Penerima Demo 893,Jl. Simulasi Blok 6 No. 893,Hemat
+LOAD01,LOAD-0894,Semarang,500,BOX-01,1,Penerima Demo 894,Jl. Simulasi Blok 7 No. 894,Reguler
+LOAD01,LOAD-0895,Surabaya,550,BOX-01,1,Penerima Demo 895,Jl. Simulasi Blok 8 No. 895,Ekspres
+LOAD01,LOAD-0896,Bekasi,600,BOX-01,1,Penerima Demo 896,Jl. Simulasi Blok 9 No. 896,Hemat
+LOAD01,LOAD-0897,Bandung,650,BOX-01,1,Penerima Demo 897,Jl. Simulasi Blok 10 No. 897,Reguler
+LOAD01,LOAD-0898,Bogor,700,BOX-01,1,Penerima Demo 898,Jl. Simulasi Blok 11 No. 898,Ekspres
+LOAD01,LOAD-0899,Jakarta Selatan,750,BOX-01,1,Penerima Demo 899,Jl. Simulasi Blok 12 No. 899,Hemat
+LOAD01,LOAD-0900,Solo,800,BOX-01,1,Penerima Demo 900,Jl. Simulasi Blok 1 No. 900,Reguler
+LOAD01,LOAD-0901,Medan,850,BOX-01,1,Penerima Demo 901,Jl. Simulasi Blok 2 No. 901,Ekspres
+LOAD01,LOAD-0902,Semarang,900,BOX-01,1,Penerima Demo 902,Jl. Simulasi Blok 3 No. 902,Hemat
+LOAD01,LOAD-0903,Surabaya,950,BOX-01,1,Penerima Demo 903,Jl. Simulasi Blok 4 No. 903,Reguler
+LOAD01,LOAD-0904,Bekasi,1000,BOX-01,1,Penerima Demo 904,Jl. Simulasi Blok 5 No. 904,Ekspres
+LOAD01,LOAD-0905,Bandung,1050,BOX-01,1,Penerima Demo 905,Jl. Simulasi Blok 6 No. 905,Hemat
+LOAD01,LOAD-0906,Bogor,1100,BOX-01,1,Penerima Demo 906,Jl. Simulasi Blok 7 No. 906,Reguler
+LOAD01,LOAD-0907,Jakarta Selatan,1150,BOX-01,1,Penerima Demo 907,Jl. Simulasi Blok 8 No. 907,Ekspres
+LOAD01,LOAD-0908,Solo,1200,BOX-01,1,Penerima Demo 908,Jl. Simulasi Blok 9 No. 908,Hemat
+LOAD01,LOAD-0909,Medan,1250,BOX-01,1,Penerima Demo 909,Jl. Simulasi Blok 10 No. 909,Reguler
+LOAD01,LOAD-0910,Semarang,1300,BOX-01,1,Penerima Demo 910,Jl. Simulasi Blok 11 No. 910,Ekspres
+LOAD01,LOAD-0911,Surabaya,1350,BOX-01,1,Penerima Demo 911,Jl. Simulasi Blok 12 No. 911,Hemat
+LOAD01,LOAD-0912,Bekasi,200,BOX-01,1,Penerima Demo 912,Jl. Simulasi Blok 1 No. 912,Reguler
+LOAD01,LOAD-0913,Bandung,250,BOX-01,1,Penerima Demo 913,Jl. Simulasi Blok 2 No. 913,Ekspres
+LOAD01,LOAD-0914,Bogor,300,BOX-01,1,Penerima Demo 914,Jl. Simulasi Blok 3 No. 914,Hemat
+LOAD01,LOAD-0915,Jakarta Selatan,350,BOX-01,1,Penerima Demo 915,Jl. Simulasi Blok 4 No. 915,Reguler
+LOAD01,LOAD-0916,Solo,400,BOX-01,1,Penerima Demo 916,Jl. Simulasi Blok 5 No. 916,Ekspres
+LOAD01,LOAD-0917,Medan,450,BOX-01,1,Penerima Demo 917,Jl. Simulasi Blok 6 No. 917,Hemat
+LOAD01,LOAD-0918,Semarang,500,BOX-01,1,Penerima Demo 918,Jl. Simulasi Blok 7 No. 918,Reguler
+LOAD01,LOAD-0919,Surabaya,550,BOX-01,1,Penerima Demo 919,Jl. Simulasi Blok 8 No. 919,Ekspres
+LOAD01,LOAD-0920,Bekasi,600,BOX-01,1,Penerima Demo 920,Jl. Simulasi Blok 9 No. 920,Hemat
+LOAD01,LOAD-0921,Bandung,650,BOX-01,1,Penerima Demo 921,Jl. Simulasi Blok 10 No. 921,Reguler
+LOAD01,LOAD-0922,Bogor,700,BOX-01,1,Penerima Demo 922,Jl. Simulasi Blok 11 No. 922,Ekspres
+LOAD01,LOAD-0923,Jakarta Selatan,750,BOX-01,1,Penerima Demo 923,Jl. Simulasi Blok 12 No. 923,Hemat
+LOAD01,LOAD-0924,Solo,800,BOX-01,1,Penerima Demo 924,Jl. Simulasi Blok 1 No. 924,Reguler
+LOAD01,LOAD-0925,Medan,850,BOX-01,1,Penerima Demo 925,Jl. Simulasi Blok 2 No. 925,Ekspres
+LOAD01,LOAD-0926,Semarang,900,BOX-01,1,Penerima Demo 926,Jl. Simulasi Blok 3 No. 926,Hemat
+LOAD01,LOAD-0927,Surabaya,950,BOX-01,1,Penerima Demo 927,Jl. Simulasi Blok 4 No. 927,Reguler
+LOAD01,LOAD-0928,Bekasi,1000,BOX-01,1,Penerima Demo 928,Jl. Simulasi Blok 5 No. 928,Ekspres
+LOAD01,LOAD-0929,Bandung,1050,BOX-01,1,Penerima Demo 929,Jl. Simulasi Blok 6 No. 929,Hemat
+LOAD01,LOAD-0930,Bogor,1100,BOX-01,1,Penerima Demo 930,Jl. Simulasi Blok 7 No. 930,Reguler
+LOAD01,LOAD-0931,Jakarta Selatan,1150,BOX-01,1,Penerima Demo 931,Jl. Simulasi Blok 8 No. 931,Ekspres
+LOAD01,LOAD-0932,Solo,1200,BOX-01,1,Penerima Demo 932,Jl. Simulasi Blok 9 No. 932,Hemat
+LOAD01,LOAD-0933,Medan,1250,BOX-01,1,Penerima Demo 933,Jl. Simulasi Blok 10 No. 933,Reguler
+LOAD01,LOAD-0934,Semarang,1300,BOX-01,1,Penerima Demo 934,Jl. Simulasi Blok 11 No. 934,Ekspres
+LOAD01,LOAD-0935,Surabaya,1350,BOX-01,1,Penerima Demo 935,Jl. Simulasi Blok 12 No. 935,Hemat
+LOAD01,LOAD-0936,Bekasi,200,BOX-01,1,Penerima Demo 936,Jl. Simulasi Blok 1 No. 936,Reguler
+LOAD01,LOAD-0937,Bandung,250,BOX-01,1,Penerima Demo 937,Jl. Simulasi Blok 2 No. 937,Ekspres
+LOAD01,LOAD-0938,Bogor,300,BOX-01,1,Penerima Demo 938,Jl. Simulasi Blok 3 No. 938,Hemat
+LOAD01,LOAD-0939,Jakarta Selatan,350,BOX-01,1,Penerima Demo 939,Jl. Simulasi Blok 4 No. 939,Reguler
+LOAD01,LOAD-0940,Solo,400,BOX-01,1,Penerima Demo 940,Jl. Simulasi Blok 5 No. 940,Ekspres
+LOAD01,LOAD-0941,Medan,450,BOX-01,1,Penerima Demo 941,Jl. Simulasi Blok 6 No. 941,Hemat
+LOAD01,LOAD-0942,Semarang,500,BOX-01,1,Penerima Demo 942,Jl. Simulasi Blok 7 No. 942,Reguler
+LOAD01,LOAD-0943,Surabaya,550,BOX-01,1,Penerima Demo 943,Jl. Simulasi Blok 8 No. 943,Ekspres
+LOAD01,LOAD-0944,Bekasi,600,BOX-01,1,Penerima Demo 944,Jl. Simulasi Blok 9 No. 944,Hemat
+LOAD01,LOAD-0945,Bandung,650,BOX-01,1,Penerima Demo 945,Jl. Simulasi Blok 10 No. 945,Reguler
+LOAD01,LOAD-0946,Bogor,700,BOX-01,1,Penerima Demo 946,Jl. Simulasi Blok 11 No. 946,Ekspres
+LOAD01,LOAD-0947,Jakarta Selatan,750,BOX-01,1,Penerima Demo 947,Jl. Simulasi Blok 12 No. 947,Hemat
+LOAD01,LOAD-0948,Solo,800,BOX-01,1,Penerima Demo 948,Jl. Simulasi Blok 1 No. 948,Reguler
+LOAD01,LOAD-0949,Medan,850,BOX-01,1,Penerima Demo 949,Jl. Simulasi Blok 2 No. 949,Ekspres
+LOAD01,LOAD-0950,Semarang,900,BOX-01,1,Penerima Demo 950,Jl. Simulasi Blok 3 No. 950,Hemat
+LOAD01,LOAD-0951,Surabaya,950,BOX-01,1,Penerima Demo 951,Jl. Simulasi Blok 4 No. 951,Reguler
+LOAD01,LOAD-0952,Bekasi,1000,BOX-01,1,Penerima Demo 952,Jl. Simulasi Blok 5 No. 952,Ekspres
+LOAD01,LOAD-0953,Bandung,1050,BOX-01,1,Penerima Demo 953,Jl. Simulasi Blok 6 No. 953,Hemat
+LOAD01,LOAD-0954,Bogor,1100,BOX-01,1,Penerima Demo 954,Jl. Simulasi Blok 7 No. 954,Reguler
+LOAD01,LOAD-0955,Jakarta Selatan,1150,BOX-01,1,Penerima Demo 955,Jl. Simulasi Blok 8 No. 955,Ekspres
+LOAD01,LOAD-0956,Solo,1200,BOX-01,1,Penerima Demo 956,Jl. Simulasi Blok 9 No. 956,Hemat
+LOAD01,LOAD-0957,Medan,1250,BOX-01,1,Penerima Demo 957,Jl. Simulasi Blok 10 No. 957,Reguler
+LOAD01,LOAD-0958,Semarang,1300,BOX-01,1,Penerima Demo 958,Jl. Simulasi Blok 11 No. 958,Ekspres
+LOAD01,LOAD-0959,Surabaya,1350,BOX-01,1,Penerima Demo 959,Jl. Simulasi Blok 12 No. 959,Hemat
+LOAD01,LOAD-0960,Bekasi,200,BOX-01,1,Penerima Demo 960,Jl. Simulasi Blok 1 No. 960,Reguler
+LOAD01,LOAD-0961,Bandung,250,BOX-01,1,Penerima Demo 961,Jl. Simulasi Blok 2 No. 961,Ekspres
+LOAD01,LOAD-0962,Bogor,300,BOX-01,1,Penerima Demo 962,Jl. Simulasi Blok 3 No. 962,Hemat
+LOAD01,LOAD-0963,Jakarta Selatan,350,BOX-01,1,Penerima Demo 963,Jl. Simulasi Blok 4 No. 963,Reguler
+LOAD01,LOAD-0964,Solo,400,BOX-01,1,Penerima Demo 964,Jl. Simulasi Blok 5 No. 964,Ekspres
+LOAD01,LOAD-0965,Medan,450,BOX-01,1,Penerima Demo 965,Jl. Simulasi Blok 6 No. 965,Hemat
+LOAD01,LOAD-0966,Semarang,500,BOX-01,1,Penerima Demo 966,Jl. Simulasi Blok 7 No. 966,Reguler
+LOAD01,LOAD-0967,Surabaya,550,BOX-01,1,Penerima Demo 967,Jl. Simulasi Blok 8 No. 967,Ekspres
+LOAD01,LOAD-0968,Bekasi,600,BOX-01,1,Penerima Demo 968,Jl. Simulasi Blok 9 No. 968,Hemat
+LOAD01,LOAD-0969,Bandung,650,BOX-01,1,Penerima Demo 969,Jl. Simulasi Blok 10 No. 969,Reguler
+LOAD01,LOAD-0970,Bogor,700,BOX-01,1,Penerima Demo 970,Jl. Simulasi Blok 11 No. 970,Ekspres
+LOAD01,LOAD-0971,Jakarta Selatan,750,BOX-01,1,Penerima Demo 971,Jl. Simulasi Blok 12 No. 971,Hemat
+LOAD01,LOAD-0972,Solo,800,BOX-01,1,Penerima Demo 972,Jl. Simulasi Blok 1 No. 972,Reguler
+LOAD01,LOAD-0973,Medan,850,BOX-01,1,Penerima Demo 973,Jl. Simulasi Blok 2 No. 973,Ekspres
+LOAD01,LOAD-0974,Semarang,900,BOX-01,1,Penerima Demo 974,Jl. Simulasi Blok 3 No. 974,Hemat
+LOAD01,LOAD-0975,Surabaya,950,BOX-01,1,Penerima Demo 975,Jl. Simulasi Blok 4 No. 975,Reguler
+LOAD01,LOAD-0976,Bekasi,1000,BOX-01,1,Penerima Demo 976,Jl. Simulasi Blok 5 No. 976,Ekspres
+LOAD01,LOAD-0977,Bandung,1050,BOX-01,1,Penerima Demo 977,Jl. Simulasi Blok 6 No. 977,Hemat
+LOAD01,LOAD-0978,Bogor,1100,BOX-01,1,Penerima Demo 978,Jl. Simulasi Blok 7 No. 978,Reguler
+LOAD01,LOAD-0979,Jakarta Selatan,1150,BOX-01,1,Penerima Demo 979,Jl. Simulasi Blok 8 No. 979,Ekspres
+LOAD01,LOAD-0980,Solo,1200,BOX-01,1,Penerima Demo 980,Jl. Simulasi Blok 9 No. 980,Hemat
+LOAD01,LOAD-0981,Medan,1250,BOX-01,1,Penerima Demo 981,Jl. Simulasi Blok 10 No. 981,Reguler
+LOAD01,LOAD-0982,Semarang,1300,BOX-01,1,Penerima Demo 982,Jl. Simulasi Blok 11 No. 982,Ekspres
+LOAD01,LOAD-0983,Surabaya,1350,BOX-01,1,Penerima Demo 983,Jl. Simulasi Blok 12 No. 983,Hemat
+LOAD01,LOAD-0984,Bekasi,200,BOX-01,1,Penerima Demo 984,Jl. Simulasi Blok 1 No. 984,Reguler
+LOAD01,LOAD-0985,Bandung,250,BOX-01,1,Penerima Demo 985,Jl. Simulasi Blok 2 No. 985,Ekspres
+LOAD01,LOAD-0986,Bogor,300,BOX-01,1,Penerima Demo 986,Jl. Simulasi Blok 3 No. 986,Hemat
+LOAD01,LOAD-0987,Jakarta Selatan,350,BOX-01,1,Penerima Demo 987,Jl. Simulasi Blok 4 No. 987,Reguler
+LOAD01,LOAD-0988,Solo,400,BOX-01,1,Penerima Demo 988,Jl. Simulasi Blok 5 No. 988,Ekspres
+LOAD01,LOAD-0989,Medan,450,BOX-01,1,Penerima Demo 989,Jl. Simulasi Blok 6 No. 989,Hemat
+LOAD01,LOAD-0990,Semarang,500,BOX-01,1,Penerima Demo 990,Jl. Simulasi Blok 7 No. 990,Reguler
+LOAD01,LOAD-0991,Surabaya,550,BOX-01,1,Penerima Demo 991,Jl. Simulasi Blok 8 No. 991,Ekspres
+LOAD01,LOAD-0992,Bekasi,600,BOX-01,1,Penerima Demo 992,Jl. Simulasi Blok 9 No. 992,Hemat
+LOAD01,LOAD-0993,Bandung,650,BOX-01,1,Penerima Demo 993,Jl. Simulasi Blok 10 No. 993,Reguler
+LOAD01,LOAD-0994,Bogor,700,BOX-01,1,Penerima Demo 994,Jl. Simulasi Blok 11 No. 994,Ekspres
+LOAD01,LOAD-0995,Jakarta Selatan,750,BOX-01,1,Penerima Demo 995,Jl. Simulasi Blok 12 No. 995,Hemat
+LOAD01,LOAD-0996,Solo,800,BOX-01,1,Penerima Demo 996,Jl. Simulasi Blok 1 No. 996,Reguler
+LOAD01,LOAD-0997,Medan,850,BOX-01,1,Penerima Demo 997,Jl. Simulasi Blok 2 No. 997,Ekspres
+LOAD01,LOAD-0998,Semarang,900,BOX-01,1,Penerima Demo 998,Jl. Simulasi Blok 3 No. 998,Hemat
+LOAD01,LOAD-0999,Surabaya,950,BOX-01,1,Penerima Demo 999,Jl. Simulasi Blok 4 No. 999,Reguler
+LOAD01,LOAD-1000,Bekasi,1000,BOX-01,1,Penerima Demo 1000,Jl. Simulasi Blok 5 No. 1000,Ekspres

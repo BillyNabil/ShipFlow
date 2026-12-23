@@ -1,0 +1,101 @@
+name: ShipFlow CI
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    name: Go integration and browser tests
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    services:
+      mysql:
+        image: mysql:8.4
+        env:
+          MYSQL_DATABASE: shipflow_test
+          MYSQL_USER: shipflow
+          MYSQL_PASSWORD: ciOnlyMySQL
+          MYSQL_RANDOM_ROOT_PASSWORD: "yes"
+        ports: ["13310:3306"]
+        options: >-
+          --health-cmd "mysqladmin ping -h 127.0.0.1 --silent"
+          --health-interval 5s --health-timeout 4s --health-retries 35
+      redis:
+        image: redis:7.4-alpine
+        ports: ["16382:6379"]
+        options: >-
+          --health-cmd "redis-cli ping"
+          --health-interval 5s --health-timeout 4s --health-retries 10
+      rabbitmq:
+        image: rabbitmq:4.4-management
+        env:
+          RABBITMQ_DEFAULT_USER: shipflow
+          RABBITMQ_DEFAULT_PASS: ciOnlyRabbit
+        ports: ["15679:5672"]
+        options: >-
+          --health-cmd "rabbitmq-diagnostics -q ping"
+          --health-interval 6s --health-timeout 6s --health-retries 25
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
+        with:
+          go-version: '1.25.x'
+          cache: true
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: '24'
+          cache: npm
+          cache-dependency-path: web/package-lock.json
+      - name: Build embedded frontend
+        working-directory: web
+        run: |
+          npm ci
+          npm run build
+      - name: Check Go code and test broker recovery
+        env:
+          CGO_ENABLED: "0"
+          SF_TEST_DSN: "shipflow:ciOnlyMySQL@tcp(127.0.0.1:13310)/shipflow_test?charset=utf8mb4&timeout=5s"
+          SF_TEST_REDIS: "127.0.0.1:16382"
+          SF_TEST_AMQP: "amqp://shipflow:ciOnlyRabbit@127.0.0.1:15679/"
+        run: |
+          go vet ./...
+          go test -v -count=1 ./...
+      - name: Run Playwright in Chrome
+        working-directory: web
+        env:
+          PW_CHROME: "1"
+          CGO_ENABLED: "0"
+        run: npm run test:e2e
+  compose:
+    name: Docker Compose smoke test
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Build and start the four containers
+        run: docker compose --env-file .env.example up --build --detach --wait --wait-timeout 240
+      - name: Verify login, queue, cache, database and seeded orders
+        run: |
+          set -eu
+          base=http://127.0.0.1:8740
+          curl --fail --silent --show-error --cookie-jar "$RUNNER_TEMP/cookies" \
+            -H 'Content-Type: application/json' \
+            -d '{"role":"admin","password":"localOnlyAdmin3274"}' "$base/api/session" | jq -e '.role == "admin" and .demo == false'
+          curl -fsS -b "$RUNNER_TEMP/cookies" "$base/api/system" | jq -e '.worker and .db_ok and .database == "MySQL" and .queue == "RabbitMQ" and .redis == "online"'
+          curl -fsS -b "$RUNNER_TEMP/cookies" "$base/api/orders?size=1" | jq -e '.total == 1288'
+          curl -fsS "$base/docs/" > /dev/null
+      - name: Print application logs on failure
+        if: failure()
+        run: docker compose --env-file .env.example logs --tail=80 app
+      - name: Stop test containers
+        if: always()
+        run: docker compose --env-file .env.example down

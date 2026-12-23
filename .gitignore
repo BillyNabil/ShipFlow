@@ -1,0 +1,11 @@
+web/node_modules/
+web/dist/
+var/
+*.exe
+*.db*
+.env
+*.log
+coverage.out
+.playwright/
+web/test-results/
+web/playwright-report/

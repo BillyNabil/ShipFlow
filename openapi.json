@@ -1,0 +1,1304 @@
+{
+  "openapi": "3.0.3",
+  "info": {
+    "title": "ShipFlow API",
+    "version": "1.0.0",
+    "description": "API operasional satu gudang. Gunakan POST /session untuk masuk, lalu jalankan permintaan di tab yang sama. Cookie sesi ditetapkan otomatis. Waktu berupa Unix milidetik. Data contoh bersifat fiktif."
+  },
+  "servers": [
+    {
+      "url": "/api"
+    }
+  ],
+  "security": [
+    {
+      "session": []
+    }
+  ],
+  "components": {
+    "securitySchemes": {
+      "session": {
+        "type": "apiKey",
+        "in": "cookie",
+        "name": "sf_session"
+      }
+    },
+    "schemas": {
+      "OrderInput": {
+        "type": "object",
+        "properties": {
+          "merchant_id": {
+            "type": "string",
+            "example": "STORE01"
+          },
+          "external_order_id": {
+            "type": "string",
+            "example": "API-TEST-01"
+          },
+          "recipient": {
+            "type": "string",
+            "example": "Ade Putra"
+          },
+          "destination_city": {
+            "type": "string",
+            "example": "Bandung"
+          },
+          "address": {
+            "type": "string",
+            "example": "Jl. Contoh 15"
+          },
+          "sku": {
+            "type": "string",
+            "example": "BOX-01"
+          },
+          "quantity": {
+            "type": "integer",
+            "example": 1
+          },
+          "weight_grams": {
+            "type": "integer",
+            "example": 450
+          },
+          "service": {
+            "type": "string",
+            "enum": [
+              "Reguler",
+              "Ekspres",
+              "Hemat"
+            ]
+          }
+        },
+        "required": [
+          "merchant_id",
+          "external_order_id",
+          "recipient",
+          "destination_city",
+          "sku",
+          "quantity",
+          "weight_grams",
+          "service"
+        ]
+      },
+      "Order": {
+        "type": "object",
+        "properties": {
+          "merchant_id": {
+            "type": "string",
+            "example": "STORE01"
+          },
+          "external_order_id": {
+            "type": "string",
+            "example": "API-TEST-01"
+          },
+          "recipient": {
+            "type": "string",
+            "example": "Ade Putra"
+          },
+          "destination_city": {
+            "type": "string",
+            "example": "Bandung"
+          },
+          "address": {
+            "type": "string",
+            "example": "Jl. Contoh 15"
+          },
+          "sku": {
+            "type": "string",
+            "example": "BOX-01"
+          },
+          "quantity": {
+            "type": "integer",
+            "example": 1
+          },
+          "weight_grams": {
+            "type": "integer",
+            "example": 450
+          },
+          "service": {
+            "type": "string",
+            "enum": [
+              "Reguler",
+              "Ekspres",
+              "Hemat"
+            ]
+          },
+          "awb": {
+            "type": "string"
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "received",
+              "packed",
+              "transit",
+              "delivered",
+              "failed",
+              "returned",
+              "cancelled"
+            ]
+          },
+          "created": {
+            "type": "integer"
+          },
+          "updated": {
+            "type": "integer"
+          },
+          "version": {
+            "type": "integer"
+          }
+        }
+      },
+      "Event": {
+        "type": "object",
+        "properties": {
+          "status": {
+            "type": "string",
+            "enum": [
+              "received",
+              "packed",
+              "transit",
+              "delivered",
+              "failed",
+              "returned",
+              "cancelled"
+            ]
+          },
+          "note": {
+            "type": "string"
+          },
+          "at": {
+            "type": "integer"
+          }
+        }
+      },
+      "Session": {
+        "type": "object",
+        "properties": {
+          "role": {
+            "type": "string"
+          },
+          "demo": {
+            "type": "boolean"
+          }
+        }
+      },
+      "Batch": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "label": {
+            "type": "string"
+          },
+          "created": {
+            "type": "integer"
+          },
+          "total": {
+            "type": "integer"
+          },
+          "pending": {
+            "type": "integer"
+          },
+          "created_count": {
+            "type": "integer"
+          },
+          "invalid": {
+            "type": "integer"
+          },
+          "duplicate": {
+            "type": "integer"
+          },
+          "failed": {
+            "type": "integer"
+          }
+        }
+      },
+      "Item": {
+        "type": "object",
+        "properties": {
+          "sku": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string"
+          },
+          "bin": {
+            "type": "string"
+          },
+          "stock": {
+            "type": "integer"
+          },
+          "limit": {
+            "type": "integer"
+          }
+        }
+      }
+    }
+  },
+  "paths": {
+    "/session": {
+      "get": {
+        "tags": [
+          "Akun"
+        ],
+        "summary": "Baca sesi",
+        "security": [],
+        "responses": {
+          "200": {
+            "description": "Berhasil",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Session"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Periksa izin (401/403), data masukan (400), ID (404), atau konflik stok, versi dan referensi (409).",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "error": {
+                      "type": "string"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "Akun"
+        ],
+        "summary": "Masuk atau ganti peran",
+        "description": "Untuk demo lokal, kata sandi boleh kosong. Mode jaringan memakai kata sandi per peran.",
+        "security": [],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "role": {
+                    "type": "string",
+                    "enum": [
+                      "admin",
+                      "seller",
+                      "warehouse",
+                      "courier"
+                    ]
+                  },
+                  "password": {
+                    "type": "string",
+                    "format": "password"
+                  }
+                },
+                "required": [
+                  "role"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Berhasil",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Session"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Periksa izin (401/403), data masukan (400), ID (404), atau konflik stok, versi dan referensi (409).",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "error": {
+                      "type": "string"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "Akun"
+        ],
+        "summary": "Keluar",
+        "security": [],
+        "responses": {
+          "204": {
+            "description": "Berhasil"
+          },
+          "default": {
+            "description": "Periksa izin (401/403), data masukan (400), ID (404), atau konflik stok, versi dan referensi (409).",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "error": {
+                      "type": "string"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/orders": {
+      "get": {
+        "tags": [
+          "Pesanan"
+        ],
+        "summary": "Cari dan saring pesanan",
+        "parameters": [
+          {
+            "in": "query",
+            "name": "q",
+            "schema": {
+              "type": "string"
+            },
+            "required": false
+          },
+          {
+            "in": "query",
+            "name": "status",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "received",
+                "packed",
+                "transit",
+                "delivered",
+                "failed",
+                "returned",
+                "cancelled",
+                "waiting"
+              ]
+            },
+            "required": false
+          },
+          {
+            "in": "query",
+            "name": "days",
+            "schema": {
+              "type": "integer"
+            },
+            "required": false
+          },
+          {
+            "in": "query",
+            "name": "service",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "Reguler",
+                "Ekspres",
+                "Hemat"
+              ]
+            },
+            "required": false
+          },
+          {
+            "in": "query",
+            "name": "page",
+            "schema": {
+              "type": "integer",
+              "default": 1,
+              "minimum": 1
+            },
+            "required": false
+          },
+          {
+            "in": "query",
+            "name": "size",
+            "schema": {
+              "type": "integer",
+              "default": 12,
+              "minimum": 1,
+              "maximum": 100
+            },
+            "required": false
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Berhasil",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "total": {
+                      "type": "integer"
+                    },
+                    "orders": {
+                      "type": "array",
+                      "items": {
+                        "$ref": "#/components/schemas/Order"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Periksa izin (401/403), data masukan (400), ID (404), atau konflik stok, versi dan referensi (409).",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "error": {
+                      "type": "string"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "Pesanan"
+        ],
+        "summary": "Buat pesanan dan alokasikan stok",
+        "description": "Kombinasi ID toko dan kode pesanan harus unik. Peran admin atau seller.",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/OrderInput"
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Berhasil",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Order"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Periksa izin (401/403), data masukan (400), ID (404), atau konflik stok, versi dan referensi (409).",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "error": {
+                      "type": "string"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/orders/{awb}": {
+      "get": {
+        "tags": [
+          "Pesanan"
+        ],
+        "summary": "Lihat detail beserta catatan petugas",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "awb",
+            "schema": {
+              "type": "string"
+            },
+            "required": true
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Berhasil",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "order": {
+                      "$ref": "#/components/schemas/Order"
+                    },
+                    "history": {
+                      "type": "array",
+                      "items": {
+                        "$ref": "#/components/schemas/Event"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Periksa izin (401/403), data masukan (400), ID (404), atau konflik stok, versi dan referensi (409).",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "error": {
+                      "type": "string"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/orders/{awb}/events": {
+      "post": {
+        "tags": [
+          "Pesanan"
+        ],
+        "summary": "Perbarui status kiriman",
+        "description": "Gunakan version terakhir. Status hanya bisa berpindah sesuai peran dan urutan yang sah.",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "awb",
+            "schema": {
+              "type": "string"
+            },
+            "required": true
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "status": {
+                    "type": "string",
+                    "enum": [
+                      "packed",
+                      "transit",
+                      "delivered",
+                      "failed",
+                      "returned",
+                      "cancelled"
+                    ]
+                  },
+                  "note": {
+                    "type": "string"
+                  },
+                  "version": {
+                    "type": "integer",
+                    "example": 1
+                  }
+                },
+                "required": [
+                  "version",
+                  "status"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Berhasil",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Order"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Periksa izin (401/403), data masukan (400), ID (404), atau konflik stok, versi dan referensi (409).",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "error": {
+                      "type": "string"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/track/{awb}": {
+      "get": {
+        "tags": [
+          "Pelacakan"
+        ],
+        "summary": "Lacak resi tanpa login",
+        "description": "Tidak menyertakan nama penerima, alamat lengkap atau catatan internal. Header X-Cache berisi HIT, MISS, atau BYPASS.",
+        "security": [],
+        "parameters": [
+          {
+            "in": "path",
+            "name": "awb",
+            "schema": {
+              "type": "string"
+            },
+            "required": true
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Berhasil",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "awb": {
+                      "type": "string"
+                    },
+                    "destination_city": {
+                      "type": "string"
+                    },
+                    "service": {
+                      "type": "string"
+                    },
+                    "status": {
+                      "type": "string",
+                      "enum": [
+                        "received",
+                        "packed",
+                        "transit",
+                        "delivered",
+                        "failed",
+                        "returned",
+                        "cancelled"
+                      ]
+                    },
+                    "version": {
+                      "type": "integer"
+                    },
+                    "history": {
+                      "type": "array",
+                      "items": {
+                        "$ref": "#/components/schemas/Event"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Periksa izin (401/403), data masukan (400), ID (404), atau konflik stok, versi dan referensi (409).",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "error": {
+                      "type": "string"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/warehouse": {
+      "get": {
+        "tags": [
+          "Gudang"
+        ],
+        "summary": "Lihat stok dan 25 mutasi terakhir",
+        "parameters": [
+          {
+            "in": "query",
+            "name": "sku",
+            "schema": {
+              "type": "string"
+            },
+            "required": false
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Berhasil",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "items": {
+                      "type": "array",
+                      "items": {
+                        "$ref": "#/components/schemas/Item"
+                      }
+                    },
+                    "movements": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "sku": {
+                            "type": "string"
+                          },
+                          "amount": {
+                            "type": "integer"
+                          },
+                          "reason": {
+                            "type": "string"
+                          },
+                          "at": {
+                            "type": "integer"
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Periksa izin (401/403), data masukan (400), ID (404), atau konflik stok, versi dan referensi (409).",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "error": {
+                      "type": "string"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "Gudang"
+        ],
+        "summary": "Terima barang",
+        "description": "Gunakan key unik per penerimaan fisik. Kunci sama akan ditolak agar stok tidak bertambah dua kali.",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "sku": {
+                    "type": "string",
+                    "example": "BOX-01"
+                  },
+                  "key": {
+                    "type": "string",
+                    "example": "RECEIPT-001"
+                  },
+                  "amount": {
+                    "type": "integer",
+                    "example": 20
+                  },
+                  "reason": {
+                    "type": "string",
+                    "example": "Penerimaan dari pemasok"
+                  }
+                },
+                "required": [
+                  "sku",
+                  "key",
+                  "amount"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "204": {
+            "description": "Berhasil"
+          },
+          "default": {
+            "description": "Periksa izin (401/403), data masukan (400), ID (404), atau konflik stok, versi dan referensi (409).",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "error": {
+                      "type": "string"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/sample.csv": {
+      "get": {
+        "tags": [
+          "Impor"
+        ],
+        "summary": "Unduh contoh 100 baris",
+        "security": [],
+        "responses": {
+          "200": {
+            "description": "Berhasil",
+            "content": {
+              "text/csv": {
+                "schema": {
+                  "type": "string",
+                  "format": "binary"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Periksa izin (401/403), data masukan (400), ID (404), atau konflik stok, versi dan referensi (409).",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "error": {
+                      "type": "string"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/imports": {
+      "post": {
+        "tags": [
+          "Impor"
+        ],
+        "summary": "Kirim CSV ke antrean",
+        "description": "UTF-8, maksimum 5.000 baris dan 2 MB. Kolom wajib merchant_id, external_order_id, destination_city, weight_grams.",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "multipart/form-data": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "file": {
+                    "type": "string",
+                    "format": "binary"
+                  }
+                },
+                "required": [
+                  "file"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "202": {
+            "description": "Masuk antrean",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "batch_id": {
+                      "type": "string"
+                    },
+                    "total": {
+                      "type": "integer"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Periksa izin (401/403), data masukan (400), ID (404), atau konflik stok, versi dan referensi (409).",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "error": {
+                      "type": "string"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "get": {
+        "tags": [
+          "Impor"
+        ],
+        "summary": "Lihat 40 impor terbaru",
+        "responses": {
+          "200": {
+            "description": "Berhasil",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/Batch"
+                  }
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Periksa izin (401/403), data masukan (400), ID (404), atau konflik stok, versi dan referensi (409).",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "error": {
+                      "type": "string"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/imports/{id}": {
+      "get": {
+        "tags": [
+          "Impor"
+        ],
+        "summary": "Baca progres dan hasil per baris",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "id",
+            "schema": {
+              "type": "string"
+            },
+            "required": true
+          },
+          {
+            "in": "query",
+            "name": "result",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "PENDING",
+                "CREATED",
+                "DUPLICATE",
+                "INVALID",
+                "FAILED"
+              ]
+            },
+            "required": false
+          },
+          {
+            "in": "query",
+            "name": "page",
+            "schema": {
+              "type": "integer",
+              "default": 1,
+              "minimum": 1
+            },
+            "required": false
+          },
+          {
+            "in": "query",
+            "name": "size",
+            "schema": {
+              "type": "integer",
+              "default": 12,
+              "minimum": 1,
+              "maximum": 100
+            },
+            "required": false
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Berhasil",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "batch": {
+                      "$ref": "#/components/schemas/Batch"
+                    },
+                    "count": {
+                      "type": "integer"
+                    },
+                    "rows": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "row": {
+                            "type": "integer"
+                          },
+                          "ref": {
+                            "type": "string"
+                          },
+                          "result": {
+                            "type": "string"
+                          },
+                          "detail": {
+                            "type": "string"
+                          },
+                          "awb": {
+                            "type": "string"
+                          },
+                          "tries": {
+                            "type": "integer"
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Periksa izin (401/403), data masukan (400), ID (404), atau konflik stok, versi dan referensi (409).",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "error": {
+                      "type": "string"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/summary": {
+      "get": {
+        "tags": [
+          "Operasional"
+        ],
+        "summary": "Ringkasan dalam WIB",
+        "parameters": [
+          {
+            "in": "query",
+            "name": "days",
+            "schema": {
+              "type": "integer",
+              "enum": [
+                7,
+                14,
+                30
+              ]
+            },
+            "required": false
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Berhasil",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "total": {
+                      "type": "integer"
+                    },
+                    "previous": {
+                      "type": "integer"
+                    },
+                    "statuses": {
+                      "type": "object",
+                      "additionalProperties": {
+                        "type": "integer"
+                      }
+                    },
+                    "series": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "date": {
+                            "type": "string"
+                          },
+                          "new": {
+                            "type": "integer"
+                          },
+                          "done": {
+                            "type": "integer"
+                          },
+                          "states": {
+                            "type": "object",
+                            "additionalProperties": {
+                              "type": "integer"
+                            }
+                          }
+                        }
+                      }
+                    },
+                    "low": {
+                      "type": "integer"
+                    },
+                    "stock": {
+                      "type": "integer"
+                    },
+                    "waiting": {
+                      "type": "integer"
+                    },
+                    "problems": {
+                      "type": "integer"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Periksa izin (401/403), data masukan (400), ID (404), atau konflik stok, versi dan referensi (409).",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "error": {
+                      "type": "string"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/system": {
+      "get": {
+        "tags": [
+          "Operasional"
+        ],
+        "summary": "Kesehatan layanan dan aktivitas worker",
+        "responses": {
+          "200": {
+            "description": "Berhasil",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "database": {
+                      "type": "string"
+                    },
+                    "db_ok": {
+                      "type": "boolean"
+                    },
+                    "latency": {
+                      "type": "string"
+                    },
+                    "queue": {
+                      "type": "string"
+                    },
+                    "worker": {
+                      "type": "boolean"
+                    },
+                    "redis": {
+                      "type": "string"
+                    },
+                    "pending": {
+                      "type": "integer"
+                    },
+                    "failed": {
+                      "type": "integer"
+                    },
+                    "hits": {
+                      "type": "integer"
+                    },
+                    "misses": {
+                      "type": "integer"
+                    },
+                    "bypasses": {
+                      "type": "integer"
+                    },
+                    "processed": {
+                      "type": "integer"
+                    },
+                    "replayed": {
+                      "type": "integer"
+                    },
+                    "started": {
+                      "type": "integer"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Periksa izin (401/403), data masukan (400), ID (404), atau konflik stok, versi dan referensi (409).",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "error": {
+                      "type": "string"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

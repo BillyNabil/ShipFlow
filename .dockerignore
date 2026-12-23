@@ -1,0 +1,10 @@
+**/node_modules
+web/dist
+web/test-results
+web/playwright-report
+.git
+.env*
+*.log
+*.exe
+var/
+docs/
